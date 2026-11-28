@@ -12,7 +12,7 @@ import { Alert, AlertDescription } from "@/components/ui/alert"
 import { buildDpl, costEach, parseDpl, type DplHeader, type OrderItem } from "@/lib/dpl"
 import { parseRincoInvoice } from "@/lib/invoice-parser"
 import { applyCatalog, knownUpcs, loadCatalog, rememberItems } from "@/lib/catalog"
-import { makeStoreUpc } from "@/lib/barcode"
+import { isValidUpcA, makeStoreUpc } from "@/lib/barcode"
 import {
   DEFAULT_SETTINGS,
   guessCategory,
@@ -82,6 +82,17 @@ export default function ReceiveOrder() {
     return { ...item, category, tickets: quoteTickets(costForPricing({ ...item }, extraPct), category, item.fastSeller, settings).tickets }
   }
 
+  /** Items with no UPC get an in-store one, so loose prizes (bouncy balls, bins) can be scanned. */
+  const withStoreUpcs = (items: OrderItem[]): OrderItem[] => {
+    const used = [...knownUpcs(), ...items.map((x) => x.upc).filter(Boolean)]
+    return items.map((it) => {
+      if (it.upc || !(it.itemNumber || it.name)) return it
+      const upc = makeStoreUpc(it.itemNumber || it.name, used)
+      used.push(upc)
+      return { ...it, upc, upcSource: "store" as const }
+    })
+  }
+
   const setItems = (items: OrderItem[]) => setDraft((d) => ({ ...d, items }))
 
   const updateItem = (id: string, patch: Partial<OrderItem>) => {
@@ -125,7 +136,10 @@ export default function ReceiveOrder() {
           ...d,
           header: { ...d.header, orderNumber: inv.invoiceNumber || d.header.orderNumber },
           extraCostPct: extra,
-          items: inv.items.map((it) => price(applyCatalog(it, catalog), extra)),
+          items: (() => {
+            const items = inv.items.map((it) => price(applyCatalog(it, catalog), extra))
+            return settings.autoStoreUpc ? withStoreUpcs(items) : items
+          })(),
         }))
         setStatus(
           `Read ${inv.items.length} items (${money(read)}).` +
@@ -174,6 +188,7 @@ export default function ReceiveOrder() {
         const label = it.itemNumber || it.name || "A new item"
         if (!it.name.trim()) p.push(`${label}: needs a name`)
         if (!it.upc.trim() && !it.itemNumber.trim()) p.push(`${label}: needs a UPC or item #`)
+        if (it.upc.length === 12 && !isValidUpcA(it.upc)) p.push(`${label}: UPC was misread, scan it again`)
         if (!(it.packCost > 0)) p.push(`${label}: needs a pack cost`)
         if (!(it.piecesPerPack > 0) || !(it.packs > 0)) p.push(`${label}: check packs and pieces`)
         if (!(it.tickets > 0)) p.push(`${label}: needs a ticket price`)
@@ -190,7 +205,9 @@ export default function ReceiveOrder() {
 
   const download = () => {
     if (problems.length) return
-    const content = buildDpl(draft.header, draft.items)
+    const items = settings.autoStoreUpc ? withStoreUpcs(draft.items) : draft.items
+    if (items !== draft.items) setItems(items)
+    const content = buildDpl(draft.header, items)
     const blob = new Blob([content], { type: "text/plain" })
     const url = URL.createObjectURL(blob)
     const a = document.createElement("a")
@@ -201,7 +218,7 @@ export default function ReceiveOrder() {
     a.download = `${base}.dpl`
     a.click()
     URL.revokeObjectURL(url)
-    rememberItems(draft.items)
+    rememberItems(items)
     setStatus(`Saved ${a.download}. Import it in Intercard. Item details are remembered for next time.`)
   }
 
@@ -321,10 +338,14 @@ export default function ReceiveOrder() {
                           onChange={(e) => updateItem(it.id, { itemNumber: e.target.value.toUpperCase() })}
                         />
                         <Input
-                          placeholder="UPC (optional)"
+                          placeholder="Scan vendor UPC"
+                          title="Scan the barcode on the package or the vendor's bin tag"
                           className="h-8 text-xs"
                           value={it.upc}
-                          onChange={(e) => updateItem(it.id, { upc: e.target.value.replace(/\D/g, "") })}
+                          onChange={(e) => {
+                            const upc = e.target.value.replace(/\D/g, "")
+                            updateItem(it.id, { upc, upcSource: upc ? "vendor" : undefined })
+                          }}
                         />
                         {!it.upc && (it.itemNumber || it.name) && (
                           <button
@@ -333,6 +354,7 @@ export default function ReceiveOrder() {
                             onClick={() =>
                               updateItem(it.id, {
                                 upc: makeStoreUpc(it.itemNumber || it.name, [...knownUpcs(), ...draft.items.map((x) => x.upc)]),
+                                upcSource: "store",
                               })
                             }
                           >
@@ -351,6 +373,17 @@ export default function ReceiveOrder() {
                           </a>
                         )}
                       </div>
+                      {it.upcSource === "store" && (
+                        <p className="text-xs text-blue-700">
+                          In-store UPC: print a label.{" "}
+                          <button className="underline" onClick={() => updateItem(it.id, { upc: "", upcSource: undefined })}>
+                            Vendor sent a tag?
+                          </button>
+                        </p>
+                      )}
+                      {it.upc.length === 12 && !isValidUpcA(it.upc) && (
+                        <p className="text-xs text-red-700">This UPC doesn't check out. Scan it again.</p>
+                      )}
                       {it.needsCheck && (
                         <p className="flex items-start gap-1 text-xs text-yellow-800">
                           <AlertTriangle className="mt-0.5 h-3 w-3 shrink-0" />

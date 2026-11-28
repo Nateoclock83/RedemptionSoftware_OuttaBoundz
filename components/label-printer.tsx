@@ -19,6 +19,7 @@ const PREFS_KEY = "outtaBoundzLabelPrefs"
 interface Row {
   key: string
   source: "order" | "saved" | "custom"
+  storeUpc: boolean
   itemNumber: string
   name: string
   code: string
@@ -58,9 +59,11 @@ export default function LabelPrinter() {
           itemNumber: it.itemNumber,
           name: it.name,
           code: it.upc || it.itemNumber,
+          storeUpc: it.upcSource === "store",
           tickets: it.tickets,
           copies: 1,
-          selected: true,
+          // Our own codes need a label; items with a vendor UPC or tag usually don't.
+          selected: it.upcSource === "store" || !it.upc,
         })
       }
     } catch {}
@@ -73,6 +76,7 @@ export default function LabelPrinter() {
         itemNumber,
         name: e.name || itemNumber,
         code: e.upc || itemNumber,
+        storeUpc: e.upcSource === "store",
         tickets: e.lockedTickets ?? e.tickets ?? 0,
         copies: 1,
         selected: false,
@@ -92,14 +96,14 @@ export default function LabelPrinter() {
 
   const makeUpc = (row: Row) => {
     const upc = makeStoreUpc(row.itemNumber || row.name, usedCodes())
-    update(row.key, { code: upc })
+    update(row.key, { code: upc, storeUpc: true })
     if (row.itemNumber) rememberUpc(row.itemNumber, upc, { name: row.name, tickets: row.tickets })
     // Keep the order being received in step with the new code.
     if (row.source === "order") {
       try {
         const draft = JSON.parse(localStorage.getItem(DRAFT_KEY) || "null")
         if (draft?.items) {
-          draft.items = draft.items.map((it: OrderItem) => (`o-${it.id}` === row.key ? { ...it, upc } : it))
+          draft.items = draft.items.map((it: OrderItem) => (`o-${it.id}` === row.key ? { ...it, upc, upcSource: "store" } : it))
           localStorage.setItem(DRAFT_KEY, JSON.stringify(draft))
         }
       } catch {}
@@ -115,6 +119,7 @@ export default function LabelPrinter() {
         key: `c-${Date.now()}`,
         source: "custom",
         itemNumber: "",
+        storeUpc: !custom.code.trim(),
         name: custom.name.trim(),
         code,
         tickets: Number(custom.tickets) || 0,
@@ -196,9 +201,9 @@ export default function LabelPrinter() {
         <CardHeader>
           <CardTitle>Choose labels</CardTitle>
           <CardDescription>
-            Items without a UPC print their item # as a barcode, which is the code Intercard already knows them by. Press
-            "Make UPC" only for items that aren't in Intercard yet, then import the order's DPL so the new code is in Intercard
-            before anyone scans it.
+            Items with an in-store UPC are ticked: they came without a vendor tag, so they need one of these. Items already in
+            Intercard under an item # (like A&A's POOPB) print that item # as a barcode, which scans as the same item. Press
+            "Make UPC" only before that item's DPL goes into Intercard.
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
@@ -255,7 +260,7 @@ export default function LabelPrinter() {
                         )}
                       </div>
                       <div className="mt-1 text-xs text-gray-500">
-                        {!r.code ? "No code" : isValidUpcA(r.code) ? (r.code.startsWith("2") ? "In-store UPC" : "UPC") : canBarcode(r.code) ? "Item # barcode" : "Can't make a barcode from this"}
+                        {!r.code ? "No code" : isValidUpcA(r.code) ? (r.storeUpc ? "In-store UPC (needs a label)" : "Vendor UPC") : canBarcode(r.code) ? "Item # barcode" : "Can't make a barcode from this"}
                       </div>
                     </TableCell>
                     <TableCell>

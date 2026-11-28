@@ -33,6 +33,7 @@ export interface PricingSettings {
   wallSteps: WallStep[]
   fastSellerBoost: number // 0.25 = +25%
   addShippingToCost: boolean
+  autoStoreUpc: boolean // give every item without a UPC an in-store UPC when an invoice is loaded
 }
 
 export const DEFAULT_SETTINGS: PricingSettings = {
@@ -55,6 +56,7 @@ export const DEFAULT_SETTINGS: PricingSettings = {
   ],
   fastSellerBoost: 0.25,
   addShippingToCost: false,
+  autoStoreUpc: true,
 }
 
 const STORAGE_KEY = "outtaBoundzPricingSettings"

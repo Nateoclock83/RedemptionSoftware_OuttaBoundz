@@ -193,6 +193,21 @@ export default function PricingSettingsPanel() {
             </label>
           </div>
 
+          <label className="flex items-start gap-2 text-sm">
+            <input
+              type="checkbox"
+              className="mt-0.5 h-4 w-4"
+              checked={s.autoStoreUpc}
+              onChange={(e) => update({ autoStoreUpc: e.target.checked })}
+            />
+            <span>
+              Give items without a UPC an in-store UPC automatically
+              <span className="block text-xs text-gray-500">
+                For loose prizes like bouncy balls. Staff can still scan the vendor's UPC over it when a tag comes in the box.
+              </span>
+            </span>
+          </label>
+
           <div className="space-y-2">
             <Label>Wall prices round up to</Label>
             {s.wallSteps.map((w, i) => (

@@ -10,6 +10,7 @@ export interface OrderItem {
   id: string
   itemNumber: string // vendor item # (e.g. JK-CREWA)
   upc: string // barcode if known; blank = use the item number
+  upcSource?: "vendor" | "store" // vendor = from the package or the vendor's bin tag; store = we made it
   name: string
   unitType: "EACH" | "INNER" | "CASE"
   packs: number
@@ -89,6 +90,7 @@ export function parseDpl(text: string): { header: DplHeader; items: OrderItem[] 
       id: `dpl-${i}-${code}`,
       itemNumber,
       upc: code !== itemNumber ? code : "",
+      upcSource: code !== itemNumber ? "vendor" : undefined,
       name,
       unitType: (["EACH", "INNER", "CASE"].includes(unitType) ? unitType : "INNER") as OrderItem["unitType"],
       packs: (Number(totalPieces) || 0) / per,

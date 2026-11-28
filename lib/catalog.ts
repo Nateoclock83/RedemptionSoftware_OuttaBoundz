@@ -6,6 +6,7 @@ import type { OrderItem } from "./dpl"
 
 export interface CatalogEntry {
   upc?: string
+  upcSource?: "vendor" | "store"
   category?: string
   fastSeller?: boolean
   lockedTickets?: number // only set when someone typed the ticket price
@@ -38,6 +39,7 @@ export function applyCatalog(item: OrderItem, catalog: Record<string, CatalogEnt
   return {
     ...item,
     upc: item.upc || entry.upc || "",
+    upcSource: item.upc ? item.upcSource : entry.upc ? entry.upcSource : item.upcSource,
     category: entry.category || item.category,
     fastSeller: entry.fastSeller ?? item.fastSeller,
     ...(entry.lockedTickets ? { tickets: entry.lockedTickets, ticketsLocked: true } : {}),
@@ -52,6 +54,7 @@ export function rememberItems(items: OrderItem[]) {
     if (!it.itemNumber) continue
     catalog[key(it.itemNumber)] = {
       upc: it.upc || undefined,
+      upcSource: it.upc ? it.upcSource : undefined,
       category: it.category,
       fastSeller: it.fastSeller,
       lockedTickets: it.ticketsLocked ? it.tickets : undefined,
@@ -68,7 +71,7 @@ export function rememberUpc(itemNumber: string, upc: string, extra: Partial<Cata
   if (!itemNumber.trim()) return
   const catalog = loadCatalog()
   const k = key(itemNumber)
-  catalog[k] = { ...catalog[k], ...extra, upc, updated: new Date().toISOString() }
+  catalog[k] = { ...catalog[k], ...extra, upc, upcSource: "store", updated: new Date().toISOString() }
   saveCatalog(catalog)
 }
 
