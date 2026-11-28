@@ -1,4 +1,4 @@
-import ProductEntryWithExport from "@/components/product-entry-with-export"
+import ReceiveOrder from "@/components/receive-order"
 
 export default function Home() {
   return (
@@ -6,10 +6,10 @@ export default function Home() {
       <div className="max-w-7xl mx-auto">
         <header className="mb-8">
           <h1 className="text-3xl font-bold text-gray-900">Outta Boundz</h1>
-          <p className="text-gray-600">DPL Export Tool</p>
+          <p className="text-gray-600">Receive a prize order</p>
         </header>
 
-        <ProductEntryWithExport />
+        <ReceiveOrder />
       </div>
     </main>
   )

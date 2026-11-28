@@ -21,6 +21,7 @@ import {
 } from "@/components/ui/dialog"
 import { Alert, AlertDescription } from "@/components/ui/alert"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+import { standardTickets } from "@/lib/pricing"
 
 // Define the prize item type
 interface PrizeItem {
@@ -71,17 +72,6 @@ export default function RedemptionPrizeManager() {
   const quickUpcInputRef = useRef<HTMLInputElement>(null)
   const downloadLinkRef = useRef<HTMLAnchorElement>(null)
 
-  // Expanded ticket ranges and intervals
-  const ticketRanges: TicketRange[] = [
-    { min: 0, max: 100, interval: 5 },
-    { min: 100, max: 1000, interval: 25 },
-    { min: 1000, max: 1500, interval: 50 },
-    { min: 1500, max: 2000, interval: 150 },
-    { min: 2000, max: 3000, interval: 200 },
-    { min: 3000, max: 7500, interval: 500 },
-    { min: 7500, max: 15000, interval: 1000 },
-    { min: 15000, max: Number.POSITIVE_INFINITY, interval: 2500 },
-  ]
 
   // Focus the quick UPC input on component mount
   useEffect(() => {
@@ -90,25 +80,7 @@ export default function RedemptionPrizeManager() {
     }
   }, [])
 
-  // Function to calculate raw ticket amount
-  const calculateRawTicketAmount = (cost: number): number => {
-    // Step 1: Convert price to base ticket value (price ÷ 0.01)
-    const baseTickets = cost / 0.01
-    // Step 2: Apply 3.0x markup
-    return baseTickets * 3.0
-  }
 
-  // Function to round up to the next interval based on ticket ranges
-  const roundUpToInterval = (ticketAmount: number): number => {
-    // Find the appropriate range
-    const range = ticketRanges.find((range) => ticketAmount >= range.min && ticketAmount <= range.max)
-
-    // If no range matches, use the last interval
-    const interval = range ? range.interval : ticketRanges[ticketRanges.length - 1].interval
-
-    // Round up to the next interval
-    return Math.ceil(ticketAmount / interval) * interval
-  }
 
   // Function to validate form inputs
   const validateForm = () => {
@@ -162,8 +134,7 @@ export default function RedemptionPrizeManager() {
     const cost = Number.parseFloat(unitCost)
 
     // Calculate ticket value
-    const rawTicketAmount = calculateRawTicketAmount(cost)
-    const finalTicketAmount = roundUpToInterval(rawTicketAmount)
+    const finalTicketAmount = standardTickets(cost)
 
     // Create new prize item
     const newPrize: PrizeItem = {
@@ -247,8 +218,7 @@ export default function RedemptionPrizeManager() {
     }
 
     // Recalculate ticket value
-    const rawTicketAmount = calculateRawTicketAmount(editingPrize.unitCost)
-    const finalTicketAmount = roundUpToInterval(rawTicketAmount)
+    const finalTicketAmount = standardTickets(editingPrize.unitCost)
 
     // Update prize in list
     setPrizes(
@@ -588,7 +558,7 @@ export default function RedemptionPrizeManager() {
               <div className="grid grid-cols-4 items-center gap-4">
                 <Label className="text-right">Ticket Value</Label>
                 <div className="col-span-3 font-medium">
-                  {roundUpToInterval(calculateRawTicketAmount(editingPrize.unitCost))}
+                  {standardTickets(editingPrize.unitCost)}
                   <span className="text-sm text-gray-500 ml-2">(Calculated automatically)</span>
                 </div>
               </div>

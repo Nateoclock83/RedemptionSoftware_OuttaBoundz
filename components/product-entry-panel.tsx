@@ -9,6 +9,7 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
+import { standardTickets } from "@/lib/pricing"
 import ProductEntryWithExport from "./product-entry-with-export"
 
 // Define the product type
@@ -34,37 +35,8 @@ export default function ProductEntryPanel() {
   // State for the list of products
   const [products, setProducts] = useState<Product[]>([])
 
-  // Expanded ticket ranges and intervals
-  const ticketRanges: TicketRange[] = [
-    { min: 0, max: 100, interval: 5 },
-    { min: 100, max: 1000, interval: 25 },
-    { min: 1000, max: 1500, interval: 50 },
-    { min: 1500, max: 2000, interval: 150 },
-    { min: 2000, max: 3000, interval: 200 },
-    { min: 3000, max: 7500, interval: 500 },
-    { min: 7500, max: 15000, interval: 1000 },
-    { min: 15000, max: Number.POSITIVE_INFINITY, interval: 2500 },
-  ]
 
-  // Function to calculate raw ticket amount
-  const calculateRawTicketAmount = (price: number): number => {
-    // Step 1: Convert price to base ticket value (price ÷ 0.01)
-    const baseTickets = price / 0.01
-    // Step 2: Apply 3.0x markup
-    return baseTickets * 3.0
-  }
 
-  // Function to round up to the next interval based on ticket ranges
-  const roundUpToInterval = (ticketAmount: number): number => {
-    // Find the appropriate range
-    const range = ticketRanges.find((range) => ticketAmount >= range.min && ticketAmount <= range.max)
-
-    // If no range matches, use the last interval
-    const interval = range ? range.interval : ticketRanges[ticketRanges.length - 1].interval
-
-    // Round up to the next interval
-    return Math.ceil(ticketAmount / interval) * interval
-  }
 
   // Function to handle form submission
   const handleSubmit = (e: React.FormEvent) => {
@@ -81,10 +53,7 @@ export default function ProductEntryPanel() {
     }
 
     // Calculate raw ticket amount
-    const rawTicketAmount = calculateRawTicketAmount(price)
-
-    // Round up to the appropriate interval
-    const finalTicketAmount = roundUpToInterval(rawTicketAmount)
+    const finalTicketAmount = standardTickets(price)
 
     // Create new product with calculated ticket amount
     const newProduct: Product = {

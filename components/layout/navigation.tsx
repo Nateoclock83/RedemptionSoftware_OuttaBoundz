@@ -53,9 +53,11 @@ export default function Navigation() {
   }
 
   const navItems = [
-    { name: "DPL Export Tool", href: "/" },
+    { name: "Receive Order", href: "/" },
     { name: "Quick Product Entry", href: "/quick-entry" },
     { name: "Redemption Manager", href: "/redemption-manager" },
+    { name: "Manual DPL", href: "/dpl-export" },
+    { name: "Pricing Rules", href: "/settings" },
   ]
 
   return (
