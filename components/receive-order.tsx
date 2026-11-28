@@ -93,6 +93,56 @@ export default function ReceiveOrder() {
     })
   }
 
+  /**
+   * Vendor UPCs come first: look each item up on the vendor's site. Anything not
+   * found keeps (or later gets) an in-store UPC.
+   */
+  const fillVendorUpcs = async (items: OrderItem[], vendor: Vendor): Promise<{ items: OrderItem[]; found: number; failed: boolean }> => {
+    if (vendor !== "RINCO") return { items, found: 0, failed: false }
+    const skus = items.filter((it) => it.itemNumber && it.upcSource !== "vendor").map((it) => it.itemNumber)
+    if (skus.length === 0) return { items, found: 0, failed: false }
+    try {
+      const res = await fetch("/api/vendor-upc", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ vendor, skus }),
+      })
+      if (!res.ok) throw new Error()
+      const { results, errors } = (await res.json()) as {
+        results: Record<string, { upc: string; name: string } | null>
+        errors: Record<string, string>
+      }
+      let found = 0
+      const out = items.map((it) => {
+        const hit = results[it.itemNumber.toUpperCase()]
+        if (!hit || !isValidUpcA(hit.upc) || it.upcSource === "vendor") return it
+        found++
+        const replacedStore = it.upcSource === "store" && it.upc && it.upc !== hit.upc
+        return {
+          ...it,
+          upc: hit.upc,
+          upcSource: "vendor" as const,
+          name: hit.name || it.name,
+          needsCheck: replacedStore
+            ? [it.needsCheck, `Now uses the vendor UPC instead of our code ${it.upc}. Change it in Intercard and reprint its bin label.`]
+                .filter(Boolean)
+                .join(" ")
+            : it.needsCheck,
+        }
+      })
+      return { items: out, found, failed: Object.keys(errors).length === skus.length }
+    } catch {
+      return { items, found: 0, failed: true }
+    }
+  }
+
+  const lookUpOne = async (it: OrderItem) => {
+    setStatus(`Looking up ${it.itemNumber}…`)
+    const { items, found, failed } = await fillVendorUpcs([{ ...it, upcSource: it.upcSource === "vendor" ? undefined : it.upcSource }], draft.vendor)
+    if (found) updateItem(it.id, { upc: items[0].upc, upcSource: "vendor", name: items[0].name, needsCheck: items[0].needsCheck })
+    setStatus(found ? `Found the vendor UPC for ${it.itemNumber}.` : failed ? "Couldn't reach rinovelty.com. Try again or scan the UPC." : `No UPC listed for ${it.itemNumber}. Scan it, or keep our code.`)
+  }
+
   const setItems = (items: OrderItem[]) => setDraft((d) => ({ ...d, items }))
 
   const updateItem = (id: string, patch: Partial<OrderItem>) => {
@@ -132,18 +182,25 @@ export default function ReceiveOrder() {
         const extra = inv.subtotal && inv.subtotal > 0 ? ((inv.shipping ?? 0) + (inv.tax ?? 0)) / inv.subtotal : 0
         const read = inv.items.reduce((s, it) => s + it.packs * it.packCost, 0)
         const totalsMatch = inv.subtotal === null || Math.abs(read - inv.subtotal) < 0.02
+        setStatus("Looking up vendor UPCs on rinovelty.com…")
+        const looked = await fillVendorUpcs(
+          inv.items.map((it) => price(applyCatalog(it, catalog), extra)),
+          draft.vendor,
+        )
+        const items = settings.autoStoreUpc ? withStoreUpcs(looked.items) : looked.items
+        const ours = items.filter((it) => it.upcSource === "store").length
         setDraft((d) => ({
           ...d,
           header: { ...d.header, orderNumber: inv.invoiceNumber || d.header.orderNumber },
           extraCostPct: extra,
-          items: (() => {
-            const items = inv.items.map((it) => price(applyCatalog(it, catalog), extra))
-            return settings.autoStoreUpc ? withStoreUpcs(items) : items
-          })(),
+          items,
         }))
         setStatus(
           `Read ${inv.items.length} items (${money(read)}).` +
-            (totalsMatch ? " Matches the invoice subtotal." : ` Invoice subtotal is ${money(inv.subtotal!)}: a line was misread or missed.`),
+            (totalsMatch ? " Matches the invoice subtotal." : ` Invoice subtotal is ${money(inv.subtotal!)}: a line was misread or missed.`) +
+            (looked.failed
+              ? " Couldn't reach rinovelty.com for UPCs, so items got our own codes. Use the search button on a row to try again."
+              : ` Vendor UPCs found for ${looked.found}` + (ours ? `; ${ours} got our own code.` : ".")),
         )
         if (!totalsMatch || inv.unreadLines.length > 0) {
           setError(
@@ -361,24 +418,20 @@ export default function ReceiveOrder() {
                             <Barcode className="h-3 w-3" />
                           </button>
                         )}
-                        {it.itemNumber && draft.vendor === "RINCO" && (
-                          <a
+                        {it.itemNumber && draft.vendor === "RINCO" && it.upcSource !== "vendor" && (
+                          <button
                             className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded border text-gray-600 hover:bg-gray-50"
-                            title="Find the UPC on rinovelty.com"
-                            target="_blank"
-                            rel="noreferrer"
-                            href={`https://www.google.com/search?q=${encodeURIComponent(`site:rinovelty.com ${it.itemNumber}`)}`}
+                            title="Look up the vendor UPC on rinovelty.com"
+                            onClick={() => lookUpOne(it)}
                           >
                             <Search className="h-3 w-3" />
-                          </a>
+                          </button>
                         )}
                       </div>
                       {it.upcSource === "store" && (
                         <p className="text-xs text-blue-700">
-                          In-store UPC: print a label.{" "}
-                          <button className="underline" onClick={() => updateItem(it.id, { upc: "", upcSource: undefined })}>
-                            Vendor sent a tag?
-                          </button>
+                          Our own UPC (none found on the vendor's site): print a bin label. If the package has a barcode, scan it
+                          into the UPC box instead.
                         </p>
                       )}
                       {it.upc.length === 12 && !isValidUpcA(it.upc) && (

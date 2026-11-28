@@ -23,7 +23,7 @@ const money = (s: string | undefined) => (s ? Number(s.replace(/[$,\s]/g, "")) :
 
 function fixOcr(line: string): string {
   return line
-    .replace(/[|\]}]/g, " ") // stray box lines read as | ] }
+    .replace(/[|\]}~`_]/g, " ") // stray box lines and specks read as | ] } ~ ` _
     .replace(/\s+/g, " ")
     .trim()
 }
