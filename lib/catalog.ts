@@ -9,6 +9,7 @@ export interface CatalogEntry {
   category?: string
   fastSeller?: boolean
   lockedTickets?: number // only set when someone typed the ticket price
+  tickets?: number // last ticket price used, for reprinting labels
   name?: string
   updated: string
 }
@@ -54,9 +55,26 @@ export function rememberItems(items: OrderItem[]) {
       category: it.category,
       fastSeller: it.fastSeller,
       lockedTickets: it.ticketsLocked ? it.tickets : undefined,
+      tickets: it.tickets,
       name: it.name,
       updated: now,
     }
   }
   saveCatalog(catalog)
+}
+
+/** Save a code made on the Labels page so the item keeps it next time. */
+export function rememberUpc(itemNumber: string, upc: string, extra: Partial<CatalogEntry> = {}) {
+  if (!itemNumber.trim()) return
+  const catalog = loadCatalog()
+  const k = key(itemNumber)
+  catalog[k] = { ...catalog[k], ...extra, upc, updated: new Date().toISOString() }
+  saveCatalog(catalog)
+}
+
+/** Every UPC this device knows about, so a new store code never repeats one. */
+export function knownUpcs(): string[] {
+  return Object.values(loadCatalog())
+    .map((e) => e.upc)
+    .filter((u): u is string => !!u)
 }

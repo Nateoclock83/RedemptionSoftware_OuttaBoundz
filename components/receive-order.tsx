@@ -1,7 +1,8 @@
 "use client"
 
 import { useEffect, useMemo, useRef, useState } from "react"
-import { AlertTriangle, Download, FileUp, Plus, RotateCcw, Search, Trash2 } from "lucide-react"
+import Link from "next/link"
+import { AlertTriangle, Barcode, Download, FileUp, Plus, Printer, RotateCcw, Search, Trash2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -10,7 +11,8 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import { Alert, AlertDescription } from "@/components/ui/alert"
 import { buildDpl, costEach, parseDpl, type DplHeader, type OrderItem } from "@/lib/dpl"
 import { parseRincoInvoice } from "@/lib/invoice-parser"
-import { applyCatalog, loadCatalog, rememberItems } from "@/lib/catalog"
+import { applyCatalog, knownUpcs, loadCatalog, rememberItems } from "@/lib/catalog"
+import { makeStoreUpc } from "@/lib/barcode"
 import {
   DEFAULT_SETTINGS,
   guessCategory,
@@ -324,6 +326,19 @@ export default function ReceiveOrder() {
                           value={it.upc}
                           onChange={(e) => updateItem(it.id, { upc: e.target.value.replace(/\D/g, "") })}
                         />
+                        {!it.upc && (it.itemNumber || it.name) && (
+                          <button
+                            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded border text-gray-600 hover:bg-gray-50"
+                            title="Make an in-store UPC for this item"
+                            onClick={() =>
+                              updateItem(it.id, {
+                                upc: makeStoreUpc(it.itemNumber || it.name, [...knownUpcs(), ...draft.items.map((x) => x.upc)]),
+                              })
+                            }
+                          >
+                            <Barcode className="h-3 w-3" />
+                          </button>
+                        )}
                         {it.itemNumber && draft.vendor === "RINCO" && (
                           <a
                             className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded border text-gray-600 hover:bg-gray-50"
@@ -466,6 +481,11 @@ export default function ReceiveOrder() {
           <div className="flex flex-wrap gap-2">
             <Button disabled={draft.items.length === 0 || problems.length > 0} onClick={download}>
               <Download className="mr-2 h-4 w-4" /> Download DPL
+            </Button>
+            <Button variant="outline" asChild>
+              <Link href="/labels">
+                <Printer className="mr-2 h-4 w-4" /> Print bin labels
+              </Link>
             </Button>
             <Button variant="ghost" onClick={() => draft.items.length && confirm("Clear this order?") && setDraft(emptyDraft(draft.vendor))}>
               Clear order

@@ -56,6 +56,7 @@ export default function Navigation() {
     { name: "Receive Order", href: "/" },
     { name: "Quick Product Entry", href: "/quick-entry" },
     { name: "Redemption Manager", href: "/redemption-manager" },
+    { name: "Labels", href: "/labels" },
     { name: "Manual DPL", href: "/dpl-export" },
     { name: "Pricing Rules", href: "/settings" },
   ]
