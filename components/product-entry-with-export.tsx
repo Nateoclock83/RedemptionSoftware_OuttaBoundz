@@ -21,6 +21,7 @@ import {
 } from "@/components/ui/dialog"
 import { Alert, AlertDescription } from "@/components/ui/alert"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+import { standardTickets } from "@/lib/pricing"
 
 // Define the product type
 interface Product {
@@ -72,17 +73,6 @@ export default function ProductEntryWithExport() {
   // Ref for file download
   const downloadLinkRef = useRef<HTMLAnchorElement>(null)
 
-  // Expanded ticket ranges and intervals
-  const ticketRanges: TicketRange[] = [
-    { min: 0, max: 100, interval: 5 },
-    { min: 100, max: 1000, interval: 25 },
-    { min: 1000, max: 1500, interval: 50 },
-    { min: 1500, max: 2000, interval: 150 },
-    { min: 2000, max: 3000, interval: 200 },
-    { min: 3000, max: 7500, interval: 500 },
-    { min: 7500, max: 15000, interval: 1000 },
-    { min: 15000, max: Number.POSITIVE_INFINITY, interval: 2500 },
-  ]
 
   // Add localStorage key constant
   const STORAGE_KEY = "outtaBoundzProductList"
@@ -116,25 +106,7 @@ export default function ProductEntryWithExport() {
     localStorage.removeItem(STORAGE_KEY)
   }
 
-  // Function to calculate raw ticket amount
-  const calculateRawTicketAmount = (cost: number): number => {
-    // Step 1: Convert price to base ticket value (price ÷ 0.01)
-    const baseTickets = cost / 0.01
-    // Step 2: Apply 3.0x markup
-    return baseTickets * 3.0
-  }
 
-  // Function to round up to the next interval based on ticket ranges
-  const roundUpToInterval = (ticketAmount: number): number => {
-    // Find the appropriate range
-    const range = ticketRanges.find((range) => ticketAmount >= range.min && ticketAmount <= range.max)
-
-    // If no range matches, use the last interval
-    const interval = range ? range.interval : ticketRanges[ticketRanges.length - 1].interval
-
-    // Round up to the next interval
-    return Math.ceil(ticketAmount / interval) * interval
-  }
 
   // Function to calculate unit cost from total cost and items per unit
   const calculateUnitCost = (totalCost: number, itemsPerUnit: number): number => {
@@ -156,8 +128,7 @@ export default function ProductEntryWithExport() {
     const unitCostValue = Number.parseFloat(unitCost)
 
     // Calculate ticket value based on unit cost
-    const rawTicketAmount = calculateRawTicketAmount(unitCostValue)
-    const finalTicketAmount = roundUpToInterval(rawTicketAmount)
+    const finalTicketAmount = standardTickets(unitCostValue)
 
     // Create new product
     const newProduct: Product = {
@@ -272,8 +243,7 @@ export default function ProductEntryWithExport() {
 
     if (!editingProduct.isManualTicket) {
       // Recalculate ticket value only for automatic mode
-      const rawTicketAmount = calculateRawTicketAmount(editingProduct.unitCost)
-      finalTicketAmount = roundUpToInterval(rawTicketAmount)
+      finalTicketAmount = standardTickets(editingProduct.unitCost)
     }
 
     // Update product in list, preserving the manual ticket flag
@@ -445,8 +415,7 @@ export default function ProductEntryWithExport() {
 
     if (editingProduct.isManualTicket) {
       // Switch back to automatic calculation
-      const rawTicketAmount = calculateRawTicketAmount(editingProduct.unitCost)
-      const finalTicketAmount = roundUpToInterval(rawTicketAmount)
+      const finalTicketAmount = standardTickets(editingProduct.unitCost)
 
       setEditingProduct({
         ...editingProduct,
@@ -600,7 +569,7 @@ export default function ProductEntryWithExport() {
             <div className="space-y-2">
               <Label>Calculated Ticket Value</Label>
               <div className="p-2 bg-gray-100 rounded-md font-medium">
-                {unitCost ? roundUpToInterval(calculateRawTicketAmount(Number(unitCost))) : 0}
+                {unitCost ? standardTickets(Number(unitCost)) : 0}
               </div>
             </div>
 
@@ -911,7 +880,7 @@ export default function ProductEntryWithExport() {
                   ) : (
                     <div className="flex items-center gap-2">
                       <span className="font-medium">
-                        {roundUpToInterval(calculateRawTicketAmount(editingProduct.unitCost))}
+                        {standardTickets(editingProduct.unitCost)}
                       </span>
                       <Button
                         variant="outline"
