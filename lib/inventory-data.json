@@ -1,0 +1,4314 @@
+[
+{
+"id": "0",
+"name": "7.5\" Pirate Stationery Set",
+"barcode": "632365903568",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "1",
+"name": "DBTOOTGA-Tootsie Roll Frooties Green Apple Bag (3",
+"barcode": "0071720078426",
+"tickets": 0,
+"department": "Redemption"
+},
+{
+"id": "2",
+"name": "DBTOOTSL-Tootsie Roll Frooties Strawberry Lemonad",
+"barcode": "0071720078525",
+"tickets": 10,
+"department": "Redemption"
+},
+{
+"id": "3",
+"name": "DB125843-Neon Lasers Mini Straws Power Powder Cand",
+"barcode": "0072084018431",
+"tickets": 10,
+"department": "Redemption"
+},
+{
+"id": "4",
+"name": "Milk Duds Movie Box",
+"barcode": "010700021526",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "5",
+"name": "Whoppers Candy",
+"barcode": "010700024404",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "6",
+"name": "Smarties Theatre Box",
+"barcode": "011206030074",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "7",
+"name": "Charms Fluffy Stuff Cotton Candy",
+"barcode": "014200004409",
+"tickets": 375,
+"department": "Redemption"
+},
+{
+"id": "8",
+"name": "Sugar Babies Movie Box",
+"barcode": "014200535491",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "9",
+"name": "6160628TR3-Parade Cotton Candy",
+"barcode": "014200612208",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "10",
+"name": "Beetlejuice Plush Throw",
+"barcode": "01488022",
+"tickets": 12000,
+"department": "Redemption"
+},
+{
+"id": "11",
+"name": "Fruit by the Foot",
+"barcode": "016000234048",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "12",
+"name": "EL0906-Nintendo Sport Bundle 6pc",
+"barcode": "021331057129",
+"tickets": 6000,
+"department": "Redemption"
+},
+{
+"id": "13",
+"name": "LVL UP Wooden Pickleball Set",
+"barcode": "021331076892",
+"tickets": 3600,
+"department": "Redemption"
+},
+{
+"id": "14",
+"name": "CS4099-Hockey Sticks 31in Asst (12pcs)",
+"barcode": "021331078100",
+"tickets": 2200,
+"department": "Redemption"
+},
+{
+"id": "15",
+"name": "CS4099-Hockey Sticks 31in Asst (12pcs)",
+"barcode": "021331078117",
+"tickets": 1600,
+"department": "Redemption"
+},
+{
+"id": "16",
+"name": "CS4109-Wooden Pickleball Set with 2 Paddles and 2",
+"barcode": "021331080578",
+"tickets": 2400,
+"department": "Redemption"
+},
+{
+"id": "17",
+"name": "Curve 2 Wheeled Folding Kick Scooter in Blue",
+"barcode": "021331144072",
+"tickets": 14000,
+"department": "Redemption"
+},
+{
+"id": "18",
+"name": "ACTSCOT401CV-BLU-Curve Folding Kick Scooter",
+"barcode": "021331933072",
+"tickets": 6000,
+"department": "Redemption"
+},
+{
+"id": "19",
+"name": "Original Skittles Theatre Box",
+"barcode": "022000288585",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "20",
+"name": "DB788749-Laffy Taffy Assorted Tub (145pcs)",
+"barcode": "028000993801",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "21",
+"name": "DBDUMDUM-Dum Dums Pops Assorted Bag (300pcs)",
+"barcode": "030800000603",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "22",
+"name": "TY3773-Mermaid Bubble Wand 15in (48pcs)",
+"barcode": "031462720168",
+"tickets": 275,
+"department": "Redemption"
+},
+{
+"id": "23",
+"name": "TY3765-Bubble Wand in Display Box 15in (48pcs)",
+"barcode": "031462720359",
+"tickets": 275,
+"department": "Redemption"
+},
+{
+"id": "24",
+"name": "Warheads Fruity Movie Box",
+"barcode": "032134212264",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "25",
+"name": "Reese's Pieces Movie Box",
+"barcode": "034000114702",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "26",
+"name": "Disney Princess Pop Ups! Lollipop (6pcs)",
+"barcode": "038252376178",
+"tickets": 1000,
+"department": "Redemption"
+},
+{
+"id": "27",
+"name": "Marvel Avengers Pop-Ups Lollipops -(6pcs)",
+"barcode": "038252420017",
+"tickets": 1000,
+"department": "Redemption"
+},
+{
+"id": "28",
+"name": "Peeps Lollipop Rings",
+"barcode": "038252870140",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "29",
+"name": "DB551237-M&M's Minis Candy Tube Display Box (24pc",
+"barcode": "040000002376",
+"tickets": 575,
+"department": "Redemption"
+},
+{
+"id": "30",
+"name": "Peanut M&M",
+"barcode": "040000497547",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "31",
+"name": "Ring Pop Assortment",
+"barcode": "041116005190",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "32",
+"name": "Baby Bottle Pop Original",
+"barcode": "041116006340",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "33",
+"name": "600224-Sour Candy Buttons Display Box (24pcs)",
+"barcode": "046131552209",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "34",
+"name": "SMC273-Singing Machine SingCast Kbox",
+"barcode": "047237002773",
+"tickets": 8000,
+"department": "Redemption"
+},
+{
+"id": "35",
+"name": "RC Baja Vortex",
+"barcode": "050211014402",
+"tickets": 9000,
+"department": "Redemption"
+},
+{
+"id": "36",
+"name": "Little Bebops",
+"barcode": "050211510799",
+"tickets": 3000,
+"department": "Redemption"
+},
+{
+"id": "37",
+"name": "Disney Princess Big",
+"barcode": "0563880",
+"tickets": 5400,
+"department": "Redemption"
+},
+{
+"id": "38",
+"name": "Sour Patch Kids Tropical Movie Box",
+"barcode": "070462002027",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "39",
+"name": "Swedish fish mini tropical",
+"barcode": "070462004083",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "40",
+"name": "DBFIS-Swedish Fish Display Box (240 pcs)",
+"barcode": "070462041040",
+"tickets": 35,
+"department": "Redemption"
+},
+{
+"id": "41",
+"name": "Sour patch kids",
+"barcode": "070462082517",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "42",
+"name": "Swedish Fish Movie Box",
+"barcode": "070462431230",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "43",
+"name": "DB42080803-Honey Bun Cow Tales (36ct)",
+"barcode": "070622400038",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "44",
+"name": "DB420610-Strawberry Smoothie Cow Tales 36ct",
+"barcode": "070622431056",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "45",
+"name": "Hot Tamales Movie Box",
+"barcode": "070970471230",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "46",
+"name": "Mike & Ikes Mega Mix Movie Box",
+"barcode": "070970473562",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "47",
+"name": "Mike&Ike Sour Mega Mix Movie Box",
+"barcode": "070970473609",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "48",
+"name": "Mike and Ike",
+"barcode": "070970475337",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "49",
+"name": "Mike and Ike Mega mix",
+"barcode": "070970475368",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "50",
+"name": "Silly Putty Original",
+"barcode": "071662203139",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "51",
+"name": "DBTOOTFP-Tootsie Roll Frooties Fruit Punch Bag of",
+"barcode": "071720078006",
+"tickets": 0,
+"department": "Redemption"
+},
+{
+"id": "52",
+"name": "DBTOOTG-Tootsie Roll Frooties Grape Bag (360 pcs)",
+"barcode": "071720078013",
+"tickets": 10,
+"department": "Redemption"
+},
+{
+"id": "53",
+"name": "DBTOOT-Tootsie Roll Midgees Bag (360 pcs)",
+"barcode": "071720078068",
+"tickets": 10,
+"department": "Redemption"
+},
+{
+"id": "54",
+"name": "DBTOOTBR-Tootsie Roll Frooties Blue Raspberry Bag",
+"barcode": "071720078433",
+"tickets": 10,
+"department": "Redemption"
+},
+{
+"id": "55",
+"name": "DBTOOTW-Tootsie Roll Frooties Watermelon Bag (360",
+"barcode": "071720078488",
+"tickets": 10,
+"department": "Redemption"
+},
+{
+"id": "56",
+"name": "Dots Movie Box",
+"barcode": "071720870006",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "57",
+"name": "Assort Lemonade Dots Movie Box",
+"barcode": "071720877753",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "58",
+"name": "DB125514-Marshmallow Snow Cones Display Box (48 pc",
+"barcode": "072084135148",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "59",
+"name": "DB55822-Hawaiian Punch Chews Tub (100pcs)",
+"barcode": "072965558223",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "60",
+"name": "DB821719-AirHeads® Extreme Sour Belts Display Box",
+"barcode": "073390008383",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "61",
+"name": "DB821344-Airheads Mini Bars Gussett Bag (80pcs)",
+"barcode": "073390009007",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "62",
+"name": "DB4121-Despicable Me PEZ Dispensers",
+"barcode": "073621001213",
+"tickets": 370,
+"department": "Redemption"
+},
+{
+"id": "63",
+"name": "DB004275-Disney PEZ Best of Pixar Dispensers",
+"barcode": "073621002753",
+"tickets": 370,
+"department": "Redemption"
+},
+{
+"id": "64",
+"name": "NOISPTY-Flarp 3in Noise Putty Display Box (12 pcs",
+"barcode": "075656000414",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "65",
+"name": "BOWSET-Cyber 22in Bow Set",
+"barcode": "075656006607",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "66",
+"name": "TY1075-Light-Up Spinner Shot",
+"barcode": "075656006898",
+"tickets": 425,
+"department": "Redemption"
+},
+{
+"id": "67",
+"name": "5567102-Splash Fun Foam Pumper",
+"barcode": "075656008908",
+"tickets": 2600,
+"department": "Redemption"
+},
+{
+"id": "68",
+"name": "LU1033-Light-Up Suction Bop Bot 7in Asst",
+"barcode": "075656019317",
+"tickets": 980,
+"department": "Redemption"
+},
+{
+"id": "69",
+"name": "NV0046-Light-Up Spring Top",
+"barcode": "075656019560",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "70",
+"name": "GR1039-Glitter Girl Princess Set",
+"barcode": "075656022560",
+"tickets": 650,
+"department": "Redemption"
+},
+{
+"id": "71",
+"name": "TG1004-Fiery Spirit Power Shot Asst",
+"barcode": "075656046849",
+"tickets": 750,
+"department": "Redemption"
+},
+{
+"id": "72",
+"name": "GR1007-Fiery Spirit Bow Shot (12 pcs)",
+"barcode": "075656046870",
+"tickets": 1350,
+"department": "Redemption"
+},
+{
+"id": "73",
+"name": "TG1005-Fiery Spirit Bow Set 22in Asst",
+"barcode": "075656046894",
+"tickets": 1120,
+"department": "Redemption"
+},
+{
+"id": "74",
+"name": "LU1027-Finger Beam Lazer Optic Lights 3pk",
+"barcode": "075656050624",
+"tickets": 800,
+"department": "Redemption"
+},
+{
+"id": "75",
+"name": "NV1107-Slip and Squeeze Water Snake",
+"barcode": "075656055599",
+"tickets": 850,
+"department": "Redemption"
+},
+{
+"id": "76",
+"name": "LI0657-Paw Patrol Scratch Sketch",
+"barcode": "075656075016",
+"tickets": 640,
+"department": "Redemption"
+},
+{
+"id": "77",
+"name": "LU1033-Light-Up Suction Bop Bot 7in Asst",
+"barcode": "075656079317",
+"tickets": 980,
+"department": "Redemption"
+},
+{
+"id": "78",
+"name": "Nerds Candy",
+"barcode": "079200558338",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "79",
+"name": "785626-Laffy Taffy Rope Candy Mystery Swirl (24pc",
+"barcode": "079200879693",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "80",
+"name": "Sweet Tarts Movie Box",
+"barcode": "079200928391",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "81",
+"name": "Laffy Taffy Sour Apple",
+"barcode": "07946424",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "82",
+"name": "Laffy Taffy Cherry",
+"barcode": "07955121",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "83",
+"name": "Laffy Taffy Banana",
+"barcode": "07961122",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "84",
+"name": "EL3099-Flexbuds Wired Earbuds with Mic- Green",
+"barcode": "080068002413",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "85",
+"name": "EL4000-Flexbuds Wired Earbuds with Mic-Red",
+"barcode": "080068002420",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "86",
+"name": "EL0495-Dinosaur Headphone with Mic",
+"barcode": "080068341154",
+"tickets": 2900,
+"department": "Redemption"
+},
+{
+"id": "87",
+"name": "EL0498-Unicorn LED Bluetooth Headphones",
+"barcode": "080068354208",
+"tickets": 3500,
+"department": "Redemption"
+},
+{
+"id": "88",
+"name": "EL4007-Tempo Stereo Headphones-Blue",
+"barcode": "080068441021",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "89",
+"name": "EL0491-Noise Cancelling Bluetooth Headphones",
+"barcode": "080068501251",
+"tickets": 8000,
+"department": "Redemption"
+},
+{
+"id": "90",
+"name": "EL0502-Platinum Bluetooth Headphone and Speaker Co",
+"barcode": "080068889656",
+"tickets": 5500,
+"department": "Redemption"
+},
+{
+"id": "91",
+"name": "MyMini Waffle Maker-MSNDW5RD",
+"barcode": "082677003256",
+"tickets": 1000,
+"department": "Redemption"
+},
+{
+"id": "92",
+"name": "MyMini Sandwich Maker-MWF5TL",
+"barcode": "082677003362",
+"tickets": 1000,
+"department": "Redemption"
+},
+{
+"id": "93",
+"name": "Modarri Toy Car Set",
+"barcode": "0863952011520",
+"tickets": 2000,
+"department": "Redemption"
+},
+{
+"id": "94",
+"name": "R1 Roadster Toy Car",
+"barcode": "0863952011520",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "95",
+"name": "LI1524-Maisto Lamborghini Launch Playset",
+"barcode": "090159070016",
+"tickets": 1150,
+"department": "Redemption"
+},
+{
+"id": "96",
+"name": "11055-ADVENTURE FORCE DIE-CAST VEHICLES",
+"barcode": "090159110552",
+"tickets": 2800,
+"department": "Redemption"
+},
+{
+"id": "97",
+"name": "Di-554EN.EXv1M-DISNEY ENCANTO KARAOKE",
+"barcode": "092298953380",
+"tickets": 6000,
+"department": "Redemption"
+},
+{
+"id": "98",
+"name": "3\" Coil Spring",
+"barcode": "097138611321",
+"tickets": 175,
+"department": "Redemption"
+},
+{
+"id": "99",
+"name": "Laser Spin Top 1.5\"",
+"barcode": "097138623188",
+"tickets": 30,
+"department": "Redemption"
+},
+{
+"id": "100",
+"name": "7.5\" Sports Ball Stationery Set",
+"barcode": "097138627483",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "101",
+"name": "Jet Football Set",
+"barcode": "097138636973",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "102",
+"name": "19\" Plastic Rocket",
+"barcode": "097138646033",
+"tickets": 315,
+"department": "Redemption"
+},
+{
+"id": "103",
+"name": "5\" Foam Disc Shooter 5 PC",
+"barcode": "097138650054",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "104",
+"name": "1.4\" Rainbow Coil Spring",
+"barcode": "097138652294",
+"tickets": 60,
+"department": "Redemption"
+},
+{
+"id": "105",
+"name": "Floating Color Timer",
+"barcode": "097138671813",
+"tickets": 950,
+"department": "Redemption"
+},
+{
+"id": "106",
+"name": "Cheerleader Set",
+"barcode": "097138676276",
+"tickets": 625,
+"department": "Redemption"
+},
+{
+"id": "107",
+"name": "7.5\" Clown Fish Stationery Set",
+"barcode": "097138691125",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "108",
+"name": "7.5\" Dinosaur Stationery Set",
+"barcode": "097138700780",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "109",
+"name": "7.5\" SmileFace Stationery Set",
+"barcode": "097138717481",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "110",
+"name": "Mad Scientists Goo",
+"barcode": "097138731128",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "111",
+"name": "8.5\" Foam Ball Slingshot",
+"barcode": "097138737823",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "112",
+"name": "6.5\" Light-Up Magic Catch Game",
+"barcode": "097138758668",
+"tickets": 575,
+"department": "Redemption"
+},
+{
+"id": "113",
+"name": "Flying Disk Launcher 3\"x2\"",
+"barcode": "097138765765",
+"tickets": 165,
+"department": "Redemption"
+},
+{
+"id": "114",
+"name": "30\" Light-Up Pump Rocket",
+"barcode": "097138801661",
+"tickets": 950,
+"department": "Redemption"
+},
+{
+"id": "115",
+"name": "Troll Plush Assorted",
+"barcode": "097138851673",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "116",
+"name": "7.5\" Zoo Animal Set",
+"barcode": "097138864871",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "117",
+"name": "12\" Bubble Message Board",
+"barcode": "097138866790",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "118",
+"name": "18\" Sequin Great White Shark",
+"barcode": "097138881595",
+"tickets": 2750,
+"department": "Redemption"
+},
+{
+"id": "119",
+"name": "7.5\" Racing Stationery Set",
+"barcode": "0971388826916",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "120",
+"name": "3\" UFO Alien Rainbow Slime",
+"barcode": "097138891365",
+"tickets": 275,
+"department": "Redemption"
+},
+{
+"id": "121",
+"name": "5\" Die-Cast VW Beetle With Surfboard",
+"barcode": "097138894793",
+"tickets": 1000,
+"department": "Redemption"
+},
+{
+"id": "122",
+"name": "16\" Llama Pillow",
+"barcode": "097138898418",
+"tickets": 1350,
+"department": "Redemption"
+},
+{
+"id": "123",
+"name": "2.5\" 2 In 1 Speed Top Flyer",
+"barcode": "097138901903",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "124",
+"name": "PFSDO50SS-16IN Sitting Dog Asst",
+"barcode": "097138902207",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "125",
+"name": "PFEG260-14.5 Eggamals Assortment #2",
+"barcode": "097138902610",
+"tickets": 550,
+"department": "Redemption"
+},
+{
+"id": "126",
+"name": "Balloon Dog Plush 13\"",
+"barcode": "097138904201",
+"tickets": 2000,
+"department": "Redemption"
+},
+{
+"id": "127",
+"name": "3\" Pull Back Plastic Sports Car",
+"barcode": "097138906243",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "128",
+"name": "2\" Pull Back Plastic Airplane",
+"barcode": "097138906304",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "129",
+"name": "5\" Wireless Speaker Buddy",
+"barcode": "097138912978",
+"tickets": 3750,
+"department": "Redemption"
+},
+{
+"id": "130",
+"name": "4\" Foam Rocket Blaster",
+"barcode": "097138913197",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "131",
+"name": "9.25\" Ball Blaster",
+"barcode": "097138913258",
+"tickets": 1325,
+"department": "Redemption"
+},
+{
+"id": "132",
+"name": "Badminton Set 19\"x11\"",
+"barcode": "097138915733",
+"tickets": 1625,
+"department": "Redemption"
+},
+{
+"id": "133",
+"name": "5\" Bowling Blaster",
+"barcode": "097138916143",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "134",
+"name": "19\" Glow In The Dark Ninja Moon Blaster Carded",
+"barcode": "097138918116",
+"tickets": 1625,
+"department": "Redemption"
+},
+{
+"id": "135",
+"name": "5\" Cupcake LED Light",
+"barcode": "097138923103",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "136",
+"name": "18\" Light-Up Foam Glider",
+"barcode": "097138926173",
+"tickets": 1300,
+"department": "Redemption"
+},
+{
+"id": "137",
+"name": "3.5\" Rainbow Stringy Ball",
+"barcode": "097138929587",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "138",
+"name": "11.75\" Rainbow Ribbon Wand",
+"barcode": "097138930262",
+"tickets": 800,
+"department": "Redemption"
+},
+{
+"id": "139",
+"name": "3\" Mini Collapsible Ball",
+"barcode": "097138930354",
+"tickets": 425,
+"department": "Redemption"
+},
+{
+"id": "140",
+"name": "Unicorn Bubble Poppers",
+"barcode": "097138931641",
+"tickets": 3125,
+"department": "Redemption"
+},
+{
+"id": "141",
+"name": "6.25\" Pop Fidget Tube",
+"barcode": "097138931696",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "142",
+"name": "Shark Bubble Poppers",
+"barcode": "097138931856",
+"tickets": 1000,
+"department": "Redemption"
+},
+{
+"id": "143",
+"name": "Star Bouncey Ball",
+"barcode": "097138932730",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "144",
+"name": "Bubble Popper Bracelet",
+"barcode": "097138933539",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "145",
+"name": "AM-DOOEL-Doodle Construct Elephant",
+"barcode": "097138935311",
+"tickets": 275,
+"department": "Redemption"
+},
+{
+"id": "146",
+"name": "19.5\" Dinosaur Washable Doodle Mat",
+"barcode": "097138935359",
+"tickets": 1075,
+"department": "Redemption"
+},
+{
+"id": "147",
+"name": "7.33\" Sloth Stretchy String",
+"barcode": "097138937070",
+"tickets": 175,
+"department": "Redemption"
+},
+{
+"id": "148",
+"name": "324117-Reversable Sea Life 8.5\" Asnt.",
+"barcode": "097138939586",
+"tickets": 550,
+"department": "Redemption"
+},
+{
+"id": "149",
+"name": "Unicorn Slap Bracelet 8.5\"",
+"barcode": "097138941107",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "150",
+"name": "TYBAS21-21.5 Baseball Bat Set",
+"barcode": "097138941602",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "151",
+"name": "325519-Monster Plush",
+"barcode": "097138954657",
+"tickets": 1050,
+"department": "Redemption"
+},
+{
+"id": "152",
+"name": "5\" Dolphin Color-A-Pal",
+"barcode": "097138970619",
+"tickets": 750,
+"department": "Redemption"
+},
+{
+"id": "153",
+"name": "KC-PBDRE-4\" Plush Dressed Animals Backpack Clip On",
+"barcode": "097138982445",
+"tickets": 425,
+"department": "Redemption"
+},
+{
+"id": "154",
+"name": "Marvel Avengers Plush Captain American",
+"barcode": "099234098051",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "155",
+"name": "Marvel Avengers Plush Spider-Man",
+"barcode": "099234098051",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "156",
+"name": "1LNIN-Nintendo 6in-8.5in Plush Asst",
+"barcode": "099234100204",
+"tickets": 910,
+"department": "Redemption"
+},
+{
+"id": "157",
+"name": "3LNIN-Nintendo 10in-12in Plush Asst",
+"barcode": "099234100211",
+"tickets": 1300,
+"department": "Redemption"
+},
+{
+"id": "158",
+"name": "1LAVEN2-Marvel Avengers Plush 9in Asst",
+"barcode": "099234112290",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "159",
+"name": "1LCBB-Crayola Bun Buns 7in Asst",
+"barcode": "099234121131",
+"tickets": 1350,
+"department": "Redemption"
+},
+{
+"id": "160",
+"name": "Marvel Avengers 14in Plush Asst",
+"barcode": "099234764246",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "161",
+"name": "10KNOB-10in Inflatable Assorted Knobby Balls (100p",
+"barcode": "10KNOB",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "162",
+"name": "18CKNOB-18in Inflatable Assorted Confetti Knobby B",
+"barcode": "18CKNOB",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "163",
+"name": "18FUNFB-18in Inflatable Funny Face Vinyl Balls (48",
+"barcode": "18FUNFB",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "164",
+"name": "18KNOB-18in Inflatable Assorted Color Knobby Balls",
+"barcode": "18KNOB",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "165",
+"name": "18RAIB-18in Inflatable Rainbow Vinyl Balls (48pcs)",
+"barcode": "18RAIB",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "166",
+"name": "18RAKNB-18in Inflatable Rainbow Knobby Vinyl Balls",
+"barcode": "18RAKNB",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "167",
+"name": "The Taste Squad (Sprinkle Donut)",
+"barcode": "190430017669",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "168",
+"name": "The Taste Squad (Maatcha Tea)",
+"barcode": "190430018710",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "169",
+"name": "The Taste Squad Lip Balm",
+"barcode": "190430018710",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "170",
+"name": "The Taste Squad (Cotton Candy Unicorn)",
+"barcode": "190430018727",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "171",
+"name": "Banzai Toss Like A Boss Outdoor Giant Pong Lawn Ga",
+"barcode": "191124304225",
+"tickets": 6000,
+"department": "Redemption"
+},
+{
+"id": "172",
+"name": "Head to Head Basketball Shooting Game",
+"barcode": "192234000779",
+"tickets": 2000,
+"department": "Redemption"
+},
+{
+"id": "173",
+"name": "Disney Toy Story Buzz Lightyear Remote Control",
+"barcode": "192234031445",
+"tickets": 850,
+"department": "Redemption"
+},
+{
+"id": "174",
+"name": "Bass Jaxx Headphones",
+"barcode": "1922342844205",
+"tickets": 2800,
+"department": "Redemption"
+},
+{
+"id": "175",
+"name": "Bass Jaxx Revive Wireless Speaker",
+"barcode": "1922343350248",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "176",
+"name": "Asora LED Speaker and Humidifer",
+"barcode": "1922344650132",
+"tickets": 875,
+"department": "Redemption"
+},
+{
+"id": "177",
+"name": "21309-My Friend Moana Disney Princess",
+"barcode": "192995213098",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "178",
+"name": "52013-Disney Princess Pop Up Play Tent",
+"barcode": "192995520134",
+"tickets": 4000,
+"department": "Redemption"
+},
+{
+"id": "179",
+"name": "Z1032-ZURU Metal Machines Color Change Car 1:64 As",
+"barcode": "193052051158",
+"tickets": 750,
+"department": "Redemption"
+},
+{
+"id": "180",
+"name": "Barbie Beach Doll",
+"barcode": "194735020027",
+"tickets": 2300,
+"department": "Redemption"
+},
+{
+"id": "181",
+"name": "Barbie Beach Doll",
+"barcode": "194735020041",
+"tickets": 2300,
+"department": "Redemption"
+},
+{
+"id": "182",
+"name": "BRBBEACH-Barbie™ Beach Doll Assortment",
+"barcode": "194735020058",
+"tickets": 2800,
+"department": "Redemption"
+},
+{
+"id": "183",
+"name": "HGK59-Mariokart Circuit Slam",
+"barcode": "194735050659",
+"tickets": 7500,
+"department": "Redemption"
+},
+{
+"id": "184",
+"name": "Hot Wheels Cars",
+"barcode": "194735103089",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "185",
+"name": "Barbie Styling Head",
+"barcode": "194735125142",
+"tickets": 3900,
+"department": "Redemption"
+},
+{
+"id": "186",
+"name": "Disney Princess Small",
+"barcode": "194735183241",
+"tickets": 4500,
+"department": "Redemption"
+},
+{
+"id": "187",
+"name": "Nerf Fortnite",
+"barcode": "195166120812",
+"tickets": 6000,
+"department": "Redemption"
+},
+{
+"id": "188",
+"name": "Nerf Mega Big Rig",
+"barcode": "195166124407",
+"tickets": 3000,
+"department": "Redemption"
+},
+{
+"id": "189",
+"name": "CONNECT 4 SPIN",
+"barcode": "195166184326",
+"tickets": 3000,
+"department": "Redemption"
+},
+{
+"id": "190",
+"name": "PN00078637_e-Nerf Elite 2.0 Target Set",
+"barcode": "195166217987",
+"tickets": 4000,
+"department": "Redemption"
+},
+{
+"id": "191",
+"name": "Hasbro Assorted Grab & Go Games",
+"barcode": "195166231051",
+"tickets": 7000,
+"department": "Redemption"
+},
+{
+"id": "192",
+"name": "PLAY-DOH MINI PLAYSET ASST",
+"barcode": "195166233789",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "193",
+"name": "PLAY-DOH MINI PLAYSET ASST",
+"barcode": "195166233802",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "194",
+"name": "LI1532-Play-Doh Mini Playsets Asst",
+"barcode": "195166233819",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "195",
+"name": "PLAY-DOH MINI PLAYSET",
+"barcode": "195166233826",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "196",
+"name": "Nerf Pro Gelfire Ghost Blaster",
+"barcode": "195166235882",
+"tickets": 9000,
+"department": "Redemption"
+},
+{
+"id": "197",
+"name": "PLV04027432-A-RAINBOW AND BLACK UNICORN PLUSH",
+"barcode": "195511221676",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "198",
+"name": "211047-B-Chicken Duck Plush",
+"barcode": "195511238445",
+"tickets": 1050,
+"department": "Redemption"
+},
+{
+"id": "199",
+"name": "2044207-1-L Green Crocodile Plush",
+"barcode": "195511253981",
+"tickets": 525,
+"department": "Redemption"
+},
+{
+"id": "200",
+"name": "1GSMMIX87-Small Generic Plush Kit (108pcs)",
+"barcode": "1GSMMIX87",
+"tickets": 475,
+"department": "Redemption"
+},
+{
+"id": "201",
+"name": "PA-RUBDR-2\" RUBBER KAWAII DRESSED ANIMALS 50CT",
+"barcode": "200013640280",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "202",
+"name": "BA-27MMB-1\" HI-BOUNCE BALL MIX 27MM 250CT ~~",
+"barcode": "201765743441",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "203",
+"name": "CA-SQZGU-1.5\" SQUEEZY YUMMY BEAR 12CT",
+"barcode": "202205334786",
+"tickets": 375,
+"department": "Redemption"
+},
+{
+"id": "204",
+"name": "JR-DOLCO-1\" DOLL COLLECTION PLASTIC RINGS 48CT",
+"barcode": "202624659859",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "205",
+"name": "JK-WHOMO-10\" MONDO WHOOPEE CUSHION",
+"barcode": "203700453316",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "206",
+"name": "CA-KLAK4-4\" MINI CLACKER",
+"barcode": "203957243531",
+"tickets": 75,
+"department": "Redemption"
+},
+{
+"id": "207",
+"name": "SL-POPM1-1\" MARBLE POPPERS",
+"barcode": "204666539540",
+"tickets": 15,
+"department": "Redemption"
+},
+{
+"id": "208",
+"name": "PA-WSAXJ-TR3 JUMBO WIGGLE FIDGET AXOLOTL 12\" 6CT",
+"barcode": "205806282289",
+"tickets": 850,
+"department": "Redemption"
+},
+{
+"id": "209",
+"name": "BA-POPAS-1.25\" POPPERS MIX 72CT",
+"barcode": "206207050101",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "210",
+"name": "PA-RUBGU-2\" RUBBER YUMMY BEARS 50CT",
+"barcode": "210581037627",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "211",
+"name": "DO-MERPR-6.75\" MERMAID PRINCESS",
+"barcode": "211514292076",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "212",
+"name": "SK-HAN2P-10\" STICKY HAND 2 PACK",
+"barcode": "213954283874",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "213",
+"name": "SL-PAPA2-2.25\" PARATROOPERS",
+"barcode": "215159078699",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "214",
+"name": "SL-MNALG-1\" GLOW IN THE DARK MINI ALIEN FIGURINES",
+"barcode": "218100099446",
+"tickets": 30,
+"department": "Redemption"
+},
+{
+"id": "215",
+"name": "SL-MNALC-1\" MINI ALIEN FIGURINES 100CT",
+"barcode": "218771204200",
+"tickets": 30,
+"department": "Redemption"
+},
+{
+"id": "216",
+"name": "SL-MFCAP-1\" MINI CAPYBARA SQUEEZY FIGURINES 100CT",
+"barcode": "220215181381",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "217",
+"name": "SL-MFSEA-1\" MINI SEA LIFE SQUEEZY FIGURINES 100CT",
+"barcode": "224681723052",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "218",
+"name": "SL-MFAXO-1\" MINI AXOLOTL SQUEEZY FIGURINES 100CT",
+"barcode": "225295806360",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "219",
+"name": "JK-DISIN-DISAPPEARING INK 10Z (2DZ/DISPLAY)",
+"barcode": "232416366122",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "220",
+"name": "ST-EMOTI-1\" EMOTICON ERASER 72CT",
+"barcode": "233138048952",
+"tickets": 15,
+"department": "Redemption"
+},
+{
+"id": "221",
+"name": "CS-AS100-1.5\"MINI COIL SPRINGS 100CT",
+"barcode": "233500016770",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "222",
+"name": "ST-STAMP-1.4\" PLASTIC STAMPERS 100CT",
+"barcode": "233993350689",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "223",
+"name": "GA-PLCHU-$100 BILL PLAYING CARDS",
+"barcode": "235150429740",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "224",
+"name": "GW-NINWA-16.5\" NINJA WARRIOR SET",
+"barcode": "236841614155",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "225",
+"name": "JK-CREWA-1.5\" CREEPY CRAWLER WALL CLIMBER",
+"barcode": "238487177957",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "226",
+"name": "27COB-27mm Confetti Hi-Bounce Balls (250 pcs)",
+"barcode": "27COB",
+"tickets": 20,
+"department": "Redemption"
+},
+{
+"id": "227",
+"name": "27MIB2-27mm (1.05in) Mixed Hi-Bounce Balls (250 pc",
+"barcode": "27MIB2",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "228",
+"name": "363233-eFrutti Gummi Lunch Bag (12pcs)",
+"barcode": "30813805001087",
+"tickets": 550,
+"department": "Redemption"
+},
+{
+"id": "229",
+"name": "Neon Apees Plush 11in Asmt",
+"barcode": "3313333333|777777777",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "230",
+"name": "Neon Apees Plush 11in Asmt",
+"barcode": "3313333334|888888888",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "231",
+"name": "3GTDALIEN-Jumbo Tie Dye Alien Plush 11.5in Mix (42",
+"barcode": "3GTDALIEN",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "232",
+"name": "45CAB-45mm (1.75in) 3-D Kawaii Cat Hi-Bounce Ball",
+"barcode": "45CAB",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "233",
+"name": "Candy Scented Pen Jolly Rancher",
+"barcode": "481057058709",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "234",
+"name": "Candy Scented Pen Mike&Ikes",
+"barcode": "481057067305",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "235",
+"name": "Candy Scented Pen Reese's",
+"barcode": "481057067404",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "236",
+"name": "363007-Large Long Ear Bunny Plush Brown",
+"barcode": "4895213819558",
+"tickets": 4000,
+"department": "Redemption"
+},
+{
+"id": "237",
+"name": "363006-Large Long Ear Bunny Cream",
+"barcode": "4895213819565",
+"tickets": 4000,
+"department": "Redemption"
+},
+{
+"id": "238",
+"name": "363012-Medium Chubby Bunny Plush Cream",
+"barcode": "4895213819749",
+"tickets": 2400,
+"department": "Redemption"
+},
+{
+"id": "239",
+"name": "363013-Chubby Bunny Plush Brown",
+"barcode": "4895213819756",
+"tickets": 2400,
+"department": "Redemption"
+},
+{
+"id": "240",
+"name": "363015-Chubby Bunny Plush Grey",
+"barcode": "4895213819763",
+"tickets": 2400,
+"department": "Redemption"
+},
+{
+"id": "241",
+"name": "Converts Robot Warrior",
+"barcode": "4895225421558",
+"tickets": 2000,
+"department": "Redemption"
+},
+{
+"id": "242",
+"name": "49TWB2-49mm (2in) Hi-Bounce Two-Color Marble Ball",
+"barcode": "49TWB2",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "243",
+"name": "PLAY DOH 6PK 30OZ ASTD",
+"barcode": "5010996307330",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "244",
+"name": "Beetlejuice Light",
+"barcode": "5056577737851",
+"tickets": 9000,
+"department": "Redemption"
+},
+{
+"id": "245",
+"name": "LP2073-Beetlejuice Light",
+"barcode": "5056577737851",
+"tickets": 7250,
+"department": "Redemption"
+},
+{
+"id": "246",
+"name": "52063-Jelly Belly Pyramid Bags Bulk 6.5 lbs. (Appr",
+"barcode": "52063",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "247",
+"name": "Fishin' Game Deluxe",
+"barcode": "5496591",
+"tickets": 2800,
+"department": "Redemption"
+},
+{
+"id": "248",
+"name": "HL9200017-SUMMER BOWLING SET",
+"barcode": "5654363",
+"tickets": 5500,
+"department": "Redemption"
+},
+{
+"id": "249",
+"name": "5800917-Boom",
+"barcode": "5800917",
+"tickets": 5000,
+"department": "Redemption"
+},
+{
+"id": "250",
+"name": "Funsicle Hot Tropics Float",
+"barcode": "6010227",
+"tickets": 4500,
+"department": "Redemption"
+},
+{
+"id": "251",
+"name": "LI0776-Disney Mini 3.5in Backpack with Candy Asst",
+"barcode": "609454685575",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "252",
+"name": "DB17177-Nintendo® Mushroom Sours (12pcs)",
+"barcode": "611508171774",
+"tickets": 875,
+"department": "Redemption"
+},
+{
+"id": "253",
+"name": "NV4006-Smooth Gel Maze Squashies 6in",
+"barcode": "613153802850",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "254",
+"name": "TY3805-Shark Jet Launcher (24pcs)",
+"barcode": "613153807541",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "255",
+"name": "NV4049-Magic Worms in Tubes Multi Colors 8in (12pc",
+"barcode": "613153809972",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "256",
+"name": "Plush Sneakers",
+"barcode": "6278923",
+"tickets": 2200,
+"department": "Redemption"
+},
+{
+"id": "257",
+"name": "Boba Tea Plush",
+"barcode": "6278998",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "258",
+"name": "Easter Painted XL Eggs",
+"barcode": "6291421",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "259",
+"name": "Popsicle Plush",
+"barcode": "6298541",
+"tickets": 2600,
+"department": "Redemption"
+},
+{
+"id": "260",
+"name": "206303069-Pastel Striped Inflatable Pool Tube",
+"barcode": "6303069",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "261",
+"name": "6303739-Water Bomb Power Toss",
+"barcode": "6303739",
+"tickets": 2400,
+"department": "Redemption"
+},
+{
+"id": "262",
+"name": "PN00043999-NERF ALPHA STRIKE",
+"barcode": "630509889617",
+"tickets": 9000,
+"department": "Redemption"
+},
+{
+"id": "263",
+"name": "306307474-Magic Track Racing Set",
+"barcode": "6307474",
+"tickets": 3000,
+"department": "Redemption"
+},
+{
+"id": "264",
+"name": "DB11500-Raindrops Candy Taco Display Box (14 pcs)",
+"barcode": "630855115002",
+"tickets": 1300,
+"department": "Redemption"
+},
+{
+"id": "265",
+"name": "DB14010-Raindrops Gummy Crazy Eyes (30pcs)",
+"barcode": "630855140103",
+"tickets": 650,
+"department": "Redemption"
+},
+{
+"id": "266",
+"name": "DB14012-Raindrops® Candy Trolls Wax Display Box (2",
+"barcode": "630855140127",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "267",
+"name": "6308696-Outdoor Tic-Tac-Toe Game",
+"barcode": "6308696",
+"tickets": 4500,
+"department": "Redemption"
+},
+{
+"id": "268",
+"name": "6308738-Slam Ball LED Game Set",
+"barcode": "6308738",
+"tickets": 5500,
+"department": "Redemption"
+},
+{
+"id": "269",
+"name": "DB10227-Candy Fan Display Box (12pcs)",
+"barcode": "632365102275",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "270",
+"name": "DB10264-Light-Up Spaceship Squeeze Candy Display B",
+"barcode": "632365102640",
+"tickets": 420,
+"department": "Redemption"
+},
+{
+"id": "271",
+"name": "DB10266-Ice Cream Twist-N-Lik Display Box (12pcs)",
+"barcode": "632365102664",
+"tickets": 340,
+"department": "Redemption"
+},
+{
+"id": "272",
+"name": "DB10269-Popcifier Dip-N-Lik Display Box (12 pcs)",
+"barcode": "632365102695",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "273",
+"name": "DB12512-ICEE Popping Candy Bulk Bag (250ct)",
+"barcode": "632365125120",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "274",
+"name": "DB12513-SLUSH PUPPiE Popping Candy Bulk Bag (250ct",
+"barcode": "632365125137",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "275",
+"name": "DB38221-Candy 22g Necklace Display Box (24pcs)",
+"barcode": "632365381441",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "276",
+"name": "DB38500-Worlds Biggest Candy Necklace Display Box",
+"barcode": "632365385005",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "277",
+"name": "DB38600-Worlds Biggest Sour Candy Necklace™ Displa",
+"barcode": "632365386002",
+"tickets": 325,
+"department": "Redemption"
+},
+{
+"id": "278",
+"name": "DB62552-Crank Pops Display Box (16pcs)",
+"barcode": "632365625514",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "279",
+"name": "DB62554-Dippin' Dots Filled Gumballs Display Box (",
+"barcode": "632365625538",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "280",
+"name": "DB62578-Dippin Dots&reg Popping Candy Display Box",
+"barcode": "632365625781",
+"tickets": 175,
+"department": "Redemption"
+},
+{
+"id": "281",
+"name": "DB62582-Squeezy Squirt Pop (12pcs)",
+"barcode": "632365625828",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "282",
+"name": "Dippin Dots Popping Candy",
+"barcode": "632365625934",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "283",
+"name": "Foam Finger Rocket",
+"barcode": "632365625934",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "284",
+"name": "DB62642-Crazy Bird Dip-N-Lik Display Box (12pcs)",
+"barcode": "632365626429",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "285",
+"name": "DB62684-Mr. Squeezy Pop Display Box (12 pcs)",
+"barcode": "632365626849",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "286",
+"name": "DB62686-Spaceship Dip-N-Lik Lollipop Pullback Dis",
+"barcode": "632365626863",
+"tickets": 340,
+"department": "Redemption"
+},
+{
+"id": "287",
+"name": "DB62688-Alien Twist-N-Lik Display Box (12 pcs)",
+"barcode": "632365626887",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "288",
+"name": "DB62708-Mossy Oak Flashlight Candy Display Box (1",
+"barcode": "632365627082",
+"tickets": 440,
+"department": "Redemption"
+},
+{
+"id": "289",
+"name": "DB62720-Egg Pop Dip-n-lik 12ct display",
+"barcode": "632365627204",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "290",
+"name": "DB62726-Make It Yourself Candy Jewelry (12pcs)",
+"barcode": "632365627259",
+"tickets": 380,
+"department": "Redemption"
+},
+{
+"id": "291",
+"name": "DB62733-Gnome Dip-N-Lik Display (8pcs)",
+"barcode": "632365627334",
+"tickets": 320,
+"department": "Redemption"
+},
+{
+"id": "292",
+"name": "DB62742-ICEE® Candy Powder Tubes (30pcs)",
+"barcode": "632365627426",
+"tickets": 75,
+"department": "Redemption"
+},
+{
+"id": "293",
+"name": "DB62746-Xtreme Lock Jaw® Sour Candy Powder Tubes",
+"barcode": "632365627464",
+"tickets": 75,
+"department": "Redemption"
+},
+{
+"id": "294",
+"name": "DB62751-ICEE Lil Dips (144pcs)",
+"barcode": "632365627518",
+"tickets": 45,
+"department": "Redemption"
+},
+{
+"id": "295",
+"name": "DB62752-ICEE Fizzy Hard Candy (144pcs)",
+"barcode": "632365627525",
+"tickets": 15,
+"department": "Redemption"
+},
+{
+"id": "296",
+"name": "DB62753-SLUSH PUPPiE Liquid-fill Hard Candy (144pc",
+"barcode": "632365627532",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "297",
+"name": "DB62780-Dippin' Dots Taffy Bites (36pcs)",
+"barcode": "632365627808",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "298",
+"name": "DB62784-SLUSH PUPPiE Candy Powder Tubes (30pcs)",
+"barcode": "632365627846",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "299",
+"name": "62786-ICEE Freeze Dried Candy (12ct)",
+"barcode": "632365627860",
+"tickets": 525,
+"department": "Redemption"
+},
+{
+"id": "300",
+"name": "DB62808-Triple Squeeze Push-up Gel Candy Display (",
+"barcode": "632365628089",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "301",
+"name": "FFOOTBALL-Finger Football Game",
+"barcode": "632365900055",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "302",
+"name": "BBNET-Basketball and Net 10in (12 pcs)",
+"barcode": "632365900062",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "303",
+"name": "PIN5-Rainbow Pin Art 5in",
+"barcode": "632365900079",
+"tickets": 1350,
+"department": "Redemption"
+},
+{
+"id": "304",
+"name": "NISW24-Ninja Sword 24in (36 pcs)",
+"barcode": "632365900130",
+"tickets": 325,
+"department": "Redemption"
+},
+{
+"id": "305",
+"name": "DIINK-Disappearing Ink 1oz (24 pcs)",
+"barcode": "632365900215",
+"tickets": 85,
+"department": "Redemption"
+},
+{
+"id": "306",
+"name": "FBOWL2-Mini Finger Bowling Game",
+"barcode": "632365900277",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "307",
+"name": "GLOPOP-Glow-in-the-Dark Ping Pong Popper",
+"barcode": "632365900291",
+"tickets": 1650,
+"department": "Redemption"
+},
+{
+"id": "308",
+"name": "PU1012-Large Bouncing Putty 1oz (12 pcs)",
+"barcode": "632365900420",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "309",
+"name": "NV0035-Twirl Ribbon 17in Wand",
+"barcode": "632365900826",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "310",
+"name": "FL0002-Light-Up Crystal Bounce Ball 2in Asst (12 p",
+"barcode": "632365901205",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "311",
+"name": "TY3461-Donut Shoppe 14pc Playset",
+"barcode": "632365901311",
+"tickets": 1050,
+"department": "Redemption"
+},
+{
+"id": "312",
+"name": "ST3308-Jumbo Sticky Slap Hand w/Handle (24 pcs)",
+"barcode": "632365901342",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "313",
+"name": "NV5004-Grow Hatching Shark Egg (12 pcs)",
+"barcode": "632365901632",
+"tickets": 325,
+"department": "Redemption"
+},
+{
+"id": "314",
+"name": "NV5006-Grow Hatching Unicorn Egg (12pcs)",
+"barcode": "632365901656",
+"tickets": 325,
+"department": "Redemption"
+},
+{
+"id": "315",
+"name": "LP2031-Color Changing LED Pineapple Light 7in",
+"barcode": "632365901687",
+"tickets": 750,
+"department": "Redemption"
+},
+{
+"id": "316",
+"name": "NV3023-Puffer 6in Balls Display Box (12 pcs)",
+"barcode": "632365901786",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "317",
+"name": "PU1126-Small Glow-in-the-Dark Putty Display Box (2",
+"barcode": "632365901908",
+"tickets": 80,
+"department": "Redemption"
+},
+{
+"id": "318",
+"name": "PU1123-Galaxy Star Slime Display Box 4in (12 pcs)",
+"barcode": "632365901915",
+"tickets": 425,
+"department": "Redemption"
+},
+{
+"id": "319",
+"name": "JCARD-Jumbo Playing Cards (12 pcs)",
+"barcode": "632365902028",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "320",
+"name": "SQ1183-Squishy Bagged Colorful 4.75in Donut Animal",
+"barcode": "632365902233",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "321",
+"name": "PU1132-Noise Putty 3in Asst Display Box (12 pcs)",
+"barcode": "632365902455",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "322",
+"name": "PU1133-Glitter Barrel Slime 2in Display Box (24 pc",
+"barcode": "632365902462",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "323",
+"name": "PU1134-Galaxy Barrel Slime 2in Display Box (24 pcs",
+"barcode": "632365902479",
+"tickets": 175,
+"department": "Redemption"
+},
+{
+"id": "324",
+"name": "16MESHFB-Mesh Bladder Football 16in Asst",
+"barcode": "632365902486",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "325",
+"name": "TG1145-Mossy Oak Bow Ball Blaster",
+"barcode": "632365902509",
+"tickets": 750,
+"department": "Redemption"
+},
+{
+"id": "326",
+"name": "GR1000-Princess Wands With Jewelry",
+"barcode": "632365902523",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "327",
+"name": "MOS1002-Mossy Oak Moose Popper",
+"barcode": "632365902554",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "328",
+"name": "CS1000-Bullseye Target with 2 Darts",
+"barcode": "632365902691",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "329",
+"name": "LP2035-Color Changing LED Ice Cream Cone 5in",
+"barcode": "632365902820",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "330",
+"name": "CS4036-Mini Pool Table 9in",
+"barcode": "632365902868",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "331",
+"name": "TM1002-Unicorn Tunnel Light 8in",
+"barcode": "632365902912",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "332",
+"name": "TM1003-Dolphin Tunnel Light 8in",
+"barcode": "632365902929",
+"tickets": 990,
+"department": "Redemption"
+},
+{
+"id": "333",
+"name": "WHOOP8-Whoopee Cushion 8in (24 pcs)",
+"barcode": "632365903216",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "334",
+"name": "NV2413-Squeeze & Stretch Pig 4in (12 pcs)",
+"barcode": "632365903377",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "335",
+"name": "FL0008-Light-Up Flashing Chick Puffer 3in Asst (24",
+"barcode": "632365903544",
+"tickets": 240,
+"department": "Redemption"
+},
+{
+"id": "336",
+"name": "FL0009-Light-Up Flashing Monster 3in",
+"barcode": "632365903551",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "337",
+"name": "Light-Up Flashing Puffer Animal 2in-3in Ass",
+"barcode": "632365903568",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "338",
+"name": "JS0007-Disappearing Ink Squirters 2pk (12 pcs)",
+"barcode": "632365903834",
+"tickets": 360,
+"department": "Redemption"
+},
+{
+"id": "339",
+"name": "ST1016-Animal Popper 1.75in Asst (24 pcs)",
+"barcode": "632365903940",
+"tickets": 175,
+"department": "Redemption"
+},
+{
+"id": "340",
+"name": "NV0095-Stretch and Mold Asst 6in Soldiers Display",
+"barcode": "632365903995",
+"tickets": 380,
+"department": "Redemption"
+},
+{
+"id": "341",
+"name": "NV0094-Alien Slingshot Asst (12 pcs)",
+"barcode": "632365904091",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "342",
+"name": "LU1006-Light-Up Finger Beams 4pk (24 pcs)",
+"barcode": "632365904237",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "343",
+"name": "NV5025-Grow Hatching Dragon Egg (12pcs)",
+"barcode": "632365904329",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "344",
+"name": "NV5026-Grow Hatching Dinosaur Egg (12pcs)",
+"barcode": "632365904336",
+"tickets": 325,
+"department": "Redemption"
+},
+{
+"id": "345",
+"name": "NV2456-Stretch & Mold Banana 7in (12pcs)",
+"barcode": "632365904725",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "346",
+"name": "Alien Ping Pong Popper",
+"barcode": "632365904794",
+"tickets": 1625,
+"department": "Redemption"
+},
+{
+"id": "347",
+"name": "NV2457-Stretch and Mold Dinosaur 7in Asst (12 pcs)",
+"barcode": "632365904909",
+"tickets": 460,
+"department": "Redemption"
+},
+{
+"id": "348",
+"name": "NV2458-Stretch and Mold Lizard",
+"barcode": "632365904916",
+"tickets": 240,
+"department": "Redemption"
+},
+{
+"id": "349",
+"name": "SON5-Sonic The Hedgehog Puffer Ball 4in Asst (12",
+"barcode": "632365904930",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "350",
+"name": "TY1060-Dinosaur Bow and Arrow Set 24in (12 pcs)",
+"barcode": "632365904954",
+"tickets": 1150,
+"department": "Redemption"
+},
+{
+"id": "351",
+"name": "LP2055-Rainbow LED Unicorn Light 9in",
+"barcode": "632365905012",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "352",
+"name": "LP2056-LED Palm Tree Light 9.5in",
+"barcode": "632365905029",
+"tickets": 2000,
+"department": "Redemption"
+},
+{
+"id": "353",
+"name": "NV2460-Squeeze Octopus 3.5in (12pcs)",
+"barcode": "632365905142",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "354",
+"name": "NV2461-Squeeze Sticky Turtle with Beads 3.5in (12p",
+"barcode": "632365905265",
+"tickets": 280,
+"department": "Redemption"
+},
+{
+"id": "355",
+"name": "NV2465-Stretch and Mold Alligator 8in Asst (12 pcs",
+"barcode": "632365905395",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "356",
+"name": "TG1178-Ultimate Blaster 14pc",
+"barcode": "632365905425",
+"tickets": 1650,
+"department": "Redemption"
+},
+{
+"id": "357",
+"name": "TY1062-Foam Glider 3 pack",
+"barcode": "632365905432",
+"tickets": 280,
+"department": "Redemption"
+},
+{
+"id": "358",
+"name": "SON8-Sonic Finger Skateboards 4in Asst (12 pcs)",
+"barcode": "632365905678",
+"tickets": 80,
+"department": "Redemption"
+},
+{
+"id": "359",
+"name": "NV2203-Metallic Trumpet 13in Asst (12pcs)",
+"barcode": "632365905739",
+"tickets": 375,
+"department": "Redemption"
+},
+{
+"id": "360",
+"name": "PU1183-Alien Putty 2in (48pc)",
+"barcode": "6323659059378",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "361",
+"name": "NV2480-Stretch and Mold Avocado 4.25in (12pcs)",
+"barcode": "632365906309",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "362",
+"name": "JS0011-Joke Metal Hand Buzzer (12 pcs)",
+"barcode": "632365906323",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "363",
+"name": "16PLB1-Monster Face Bladder Ball 16in Asst",
+"barcode": "632365906699",
+"tickets": 2300,
+"department": "Redemption"
+},
+{
+"id": "364",
+"name": "16PLB2-Animal Face Bladder Ball 16in Asst",
+"barcode": "632365906705",
+"tickets": 1600,
+"department": "Redemption"
+},
+{
+"id": "365",
+"name": "PU1187-Glow Putty Egg 2.5in (12 pcs)",
+"barcode": "632365906866",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "366",
+"name": "PU1188-Space Alien Slime 2.5in (12pcs)",
+"barcode": "632365906873",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "367",
+"name": "0GMIX4-Round Sealife 4in Plush Asst",
+"barcode": "632365907047",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "368",
+"name": "SQ1251-Unicorn Squishy 3in Asst (50 pcs)",
+"barcode": "632365907184",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "369",
+"name": "3LSQWISHF-Jumbo Sqwishland Farm Series 11in-13in (",
+"barcode": "632365907214",
+"tickets": 750,
+"department": "Redemption"
+},
+{
+"id": "370",
+"name": "LP2057-LED Neon Alien Light 7.5in",
+"barcode": "632365907320",
+"tickets": 2000,
+"department": "Redemption"
+},
+{
+"id": "371",
+"name": "LP2058-LED Neon Pineapple Light 11.5in",
+"barcode": "632365907337",
+"tickets": 2000,
+"department": "Redemption"
+},
+{
+"id": "372",
+"name": "LP2059-LED Neon Ice Cream Light 12in",
+"barcode": "632365907344",
+"tickets": 2000,
+"department": "Redemption"
+},
+{
+"id": "373",
+"name": "FOFI6A-Foam Finger Shooters (12 pcs)",
+"barcode": "632365907443",
+"tickets": 80,
+"department": "Redemption"
+},
+{
+"id": "374",
+"name": "SQ1257-Squishy Neon Basketball 2in w/Flour Asst (",
+"barcode": "632365907542",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "375",
+"name": "TY1067-Construction Excavator 7in",
+"barcode": "632365907610",
+"tickets": 650,
+"department": "Redemption"
+},
+{
+"id": "376",
+"name": "TY1070-Victory Lap Auto Race Car 2.5in Ast (48pcs",
+"barcode": "632365907641",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "377",
+"name": "NV2491-Pop Up Bowling Pin 3in (12pcs)",
+"barcode": "632365907894",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "378",
+"name": "TY0077-Giant Spider Wall Walker Asst.",
+"barcode": "632365907948",
+"tickets": 650,
+"department": "Redemption"
+},
+{
+"id": "379",
+"name": "TY1079-Graffiti Stunt Car 3.5in Asst (12pcs)",
+"barcode": "632365907979",
+"tickets": 425,
+"department": "Redemption"
+},
+{
+"id": "380",
+"name": "TY1081-Off Road Extreme Truck 1:64 Scale Asst",
+"barcode": "632365907993",
+"tickets": 525,
+"department": "Redemption"
+},
+{
+"id": "381",
+"name": "TY1082-Fire Interlocking Bricks 23pc Asst (8pcs)",
+"barcode": "632365908006",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "382",
+"name": "TY1083-Construction Interlocking Bricks 21pc Asst",
+"barcode": "632365908020",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "383",
+"name": "TY1080-Mini Truck with Launch Key 1.25in",
+"barcode": "632365908105",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "384",
+"name": "EL0932-Color Changing Light Up Wireless Speaker 4.",
+"barcode": "632365908334",
+"tickets": 1780,
+"department": "Redemption"
+},
+{
+"id": "385",
+"name": "PU1191-Pineapple Slime 5in Asst (12pcs)",
+"barcode": "632365908464",
+"tickets": 325,
+"department": "Redemption"
+},
+{
+"id": "386",
+"name": "PU1192-Dinosaur Slime 5in Asst (12pcs)",
+"barcode": "632365908488",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "387",
+"name": "PU1194-Donut Slime with Sprinkles Ast (24pcs)",
+"barcode": "632365908624",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "388",
+"name": "PU1196-Galaxy Glitter Slime Tube 5in (12pcs)",
+"barcode": "632365908709",
+"tickets": 320,
+"department": "Redemption"
+},
+{
+"id": "389",
+"name": "YY1054-Light-Up Sports Yo-Yo Asst (12pcs)",
+"barcode": "632365908761",
+"tickets": 325,
+"department": "Redemption"
+},
+{
+"id": "390",
+"name": "LP2063-Game Controller Color Changing LED Light 5i",
+"barcode": "632365908792",
+"tickets": 800,
+"department": "Redemption"
+},
+{
+"id": "391",
+"name": "PU1198-Pour It! Slimy Specimen Putty 3.5in Asst (2",
+"barcode": "632365908839",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "392",
+"name": "FL0021-Light-Up Flashing Octopus 2.5in Asst (12pcs",
+"barcode": "632365909058",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "393",
+"name": "FL0023-Light-Up Flashing Geometric Animals 3in-4in",
+"barcode": "632365909096",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "394",
+"name": "NV3090-Sports Puffer Ball 4in Asst (12pcs)",
+"barcode": "632365909119",
+"tickets": 475,
+"department": "Redemption"
+},
+{
+"id": "395",
+"name": "LU1032-Neon Light-Up Football 3in Asst (12pcs)",
+"barcode": "632365909140",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "396",
+"name": "TM1008-Alien Tunnel Light 8in",
+"barcode": "632365909195",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "397",
+"name": "TM1009-Ice Cream Tunnel Light 8in",
+"barcode": "632365909201",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "398",
+"name": "JY1001-Mood Ring (12pcs)",
+"barcode": "632365909225",
+"tickets": 275,
+"department": "Redemption"
+},
+{
+"id": "399",
+"name": "NV2502-Light-Up Octopus Suction 3in Asst. (12pcs)",
+"barcode": "632365909362",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "400",
+"name": "COIL135-Rainbow Coil Spring 135mm 5in (12pcs)",
+"barcode": "632365909485",
+"tickets": 1150,
+"department": "Redemption"
+},
+{
+"id": "401",
+"name": "SQ1264-Squishy Ice Cream and Popsicle 4.5in Asst (",
+"barcode": "632365909584",
+"tickets": 425,
+"department": "Redemption"
+},
+{
+"id": "402",
+"name": "IN1015-Inflatable Dolphin Donut 36in (12pcs)",
+"barcode": "632365909652",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "403",
+"name": "IN1016-Inflatable Alien 72in Asst (6pcs)",
+"barcode": "632365909669",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "404",
+"name": "IN1017-Inflatable Cosmic Alien 36in",
+"barcode": "632365909676",
+"tickets": 270,
+"department": "Redemption"
+},
+{
+"id": "405",
+"name": "SQ1275-Squishy Bagged Ice Cream and Popsicle 4.5in",
+"barcode": "632365909782",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "406",
+"name": "PL1053-Tie-Dye Octopus 8in Asst",
+"barcode": "632365909898",
+"tickets": 650,
+"department": "Redemption"
+},
+{
+"id": "407",
+"name": "LU1034-Foam Jet Fighter with Light 9in (12pcs)",
+"barcode": "632365910030",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "408",
+"name": "ST1028-Sponge Ball Ring Shooter 3in (36pcs)",
+"barcode": "632365910047",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "409",
+"name": "LU1035-Light-Up Alien Suction 6in Ast (12pcs)",
+"barcode": "632365910054",
+"tickets": 325,
+"department": "Redemption"
+},
+{
+"id": "410",
+"name": "NV2211-Color Changing Sealife Asst",
+"barcode": "632365910078",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "411",
+"name": "NV3034-Squishy Colorful Unicorn with Flour Inside",
+"barcode": "632365910139",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "412",
+"name": "PU1207-Care Bears Glitter Putty 3.5in (12pcs)",
+"barcode": "632365910320",
+"tickets": 425,
+"department": "Redemption"
+},
+{
+"id": "413",
+"name": "TY4157-Graffiti ATV Stunt Vehicle (8pcs)",
+"barcode": "632365910429",
+"tickets": 425,
+"department": "Redemption"
+},
+{
+"id": "414",
+"name": "LU1036-Light-Up Alien Puffer 3in Asst (12pcs)",
+"barcode": "632365910641",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "415",
+"name": "NV2513-Squeeze Sugar Ice Cream Cone 3.25in (12pcs)",
+"barcode": "632365910856",
+"tickets": 325,
+"department": "Redemption"
+},
+{
+"id": "416",
+"name": "NV2516-Squeeze Sugar Balloon Dog 4in (12pcs)",
+"barcode": "632365910931",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "417",
+"name": "SQ1303-Jumbo Squishy Butter 10in",
+"barcode": "632365911198",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "418",
+"name": "FL0024-Light-Up Puffer Duck 2in Asst (12pcs)",
+"barcode": "632365911242",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "419",
+"name": "YY1061-Light Up YoYo 2.25in (12pcs)",
+"barcode": "632365911341",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "420",
+"name": "NV1113-Sticky Splat Balloon Dog (12 pcs)",
+"barcode": "632365911501",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "421",
+"name": "PL1067-Corduroy Animal 8in Asst",
+"barcode": "632365911594",
+"tickets": 850,
+"department": "Redemption"
+},
+{
+"id": "422",
+"name": "CS1171-Mini Finger Football Set",
+"barcode": "632365911969",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "423",
+"name": "16MESHFB1-Mesh Swirl Bladder Football 16in Asst",
+"barcode": "632365912683",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "424",
+"name": "SQ1329-Squishy Slow Rise Butter 5.5in (12pcs)",
+"barcode": "632365915127",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "425",
+"name": "FLEXIABLE WHITE/RGB RING LIGHT",
+"barcode": "636980879741",
+"tickets": 5000,
+"department": "Redemption"
+},
+{
+"id": "426",
+"name": "Emption Wand Baguette Emotion",
+"barcode": "639277499202",
+"tickets": 75,
+"department": "Redemption"
+},
+{
+"id": "427",
+"name": "ST3323-Sea Life Water Game (3 styles) Display Box",
+"barcode": "642312886080",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "428",
+"name": "ST3327-Dinosaur Water Game 3 Styles (24 pcs)",
+"barcode": "642312886097",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "429",
+"name": "GL1009-Wide Glow Bracelet 8in (12 pcs)",
+"barcode": "642312887520",
+"tickets": 225,
+"department": "Redemption"
+},
+{
+"id": "430",
+"name": "ST3326-Cupcake Water Game 3 styles (24 pcs)",
+"barcode": "642312887957",
+"tickets": 300,
+"department": "Redemption"
+},
+{
+"id": "431",
+"name": "PU1185-Bucket Putty with Glitter & Ribbon 3.25in (",
+"barcode": "642312888244",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "432",
+"name": "4\" Colorful Gear 4WD Motorcycle (88854TY)",
+"barcode": "642312888541",
+"tickets": 500,
+"department": "Redemption"
+},
+{
+"id": "433",
+"name": "TY4130-Light-Up Friction ATV Display Box (12 pcs)",
+"barcode": "642312888541",
+"tickets": 820,
+"department": "Redemption"
+},
+{
+"id": "434",
+"name": "GID Spikey Bracelet Asst",
+"barcode": "642312888763",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "435",
+"name": "ST3332-Ice Cream Pop Water Game 5.2in (24pcs)",
+"barcode": "642312889715",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "436",
+"name": "PU1202-Tye Dye Slime in Bottle 5in (12pcs)",
+"barcode": "642312891930",
+"tickets": 340,
+"department": "Redemption"
+},
+{
+"id": "437",
+"name": "Lucky Brand Blanket Gray",
+"barcode": "646760165315",
+"tickets": 8000,
+"department": "Redemption"
+},
+{
+"id": "438",
+"name": "Lucky Brand Light Grey Blanket",
+"barcode": "646760165322",
+"tickets": 8000,
+"department": "Redemption"
+},
+{
+"id": "439",
+"name": "EL0901-Music Pod LED Round Speaker and Base-White",
+"barcode": "660457228800",
+"tickets": 5000,
+"department": "Redemption"
+},
+{
+"id": "440",
+"name": "LI0743-Bluey Dogtag Necklace (24pcs)",
+"barcode": "678634522672",
+"tickets": 525,
+"department": "Redemption"
+},
+{
+"id": "441",
+"name": "AR1020BK-Vortex Speaker",
+"barcode": "680079318840",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "442",
+"name": "Bottle toss",
+"barcode": "680079996512",
+"tickets": 6000,
+"department": "Redemption"
+},
+{
+"id": "443",
+"name": "LED Lawn Darts",
+"barcode": "680079998851",
+"tickets": 750,
+"department": "Redemption"
+},
+{
+"id": "444",
+"name": "Vivitar Sky Racer Drone",
+"barcode": "681066113301",
+"tickets": 2000,
+"department": "Redemption"
+},
+{
+"id": "445",
+"name": "DRC251-ASST1-VIVITAR SKY NAVIGATOR HELICOPTER",
+"barcode": "681066152089",
+"tickets": 4000,
+"department": "Redemption"
+},
+{
+"id": "446",
+"name": "Vivitar Robo",
+"barcode": "681066560709",
+"tickets": 3000,
+"department": "Redemption"
+},
+{
+"id": "447",
+"name": "DB539432-Kidsmania Rock-Paper-Scissors 12ct",
+"barcode": "686464432009",
+"tickets": 550,
+"department": "Redemption"
+},
+{
+"id": "448",
+"name": "Star Wars The Mandalorian 3-Pak Finger Pack with A",
+"barcode": "687554342574",
+"tickets": 4000,
+"department": "Redemption"
+},
+{
+"id": "449",
+"name": "EL1016-Light Up Karaoke Mic Black",
+"barcode": "694026820317",
+"tickets": 2400,
+"department": "Redemption"
+},
+{
+"id": "450",
+"name": "YZ33100123718AA-Stainless Steel Water Bottle - Pin",
+"barcode": "6971268321555",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "451",
+"name": "YZ33100123718AB-Stainless Steal Water Bottle - Blu",
+"barcode": "6971268321562",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "452",
+"name": "Umbro Size 4 Youth Soccer Ball, Yellow",
+"barcode": "6972291392628",
+"tickets": 3500,
+"department": "Redemption"
+},
+{
+"id": "453",
+"name": "6NESPB-Inflatable 6in Neon Space Balls (100pcs)",
+"barcode": "6NESPB",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "454",
+"name": "Beetlejuice Monopoly",
+"barcode": "700304153111",
+"tickets": 13000,
+"department": "Redemption"
+},
+{
+"id": "455",
+"name": "CS1134-Beetlejuice Monopoly",
+"barcode": "700304153111",
+"tickets": 7200,
+"department": "Redemption"
+},
+{
+"id": "456",
+"name": "CS4066-Color Magnetic Sketcher",
+"barcode": "710413039817",
+"tickets": 1150,
+"department": "Redemption"
+},
+{
+"id": "457",
+"name": "TY3179-Sophie Doll with Pets Accessory Set 9pc 12i",
+"barcode": "710413053646",
+"tickets": 1750,
+"department": "Redemption"
+},
+{
+"id": "458",
+"name": "CS4075-Plunk Game",
+"barcode": "710413065588",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "459",
+"name": "CS4138-Foam Baseball Bat with Ball 24in (12pcs)",
+"barcode": "710413071497",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "460",
+"name": "CS4139-Electronic Doodle Board 8.5in",
+"barcode": "710413072869",
+"tickets": 1950,
+"department": "Redemption"
+},
+{
+"id": "461",
+"name": "LI1522-TMNT Travel Color Sketcher",
+"barcode": "710413200811",
+"tickets": 1350,
+"department": "Redemption"
+},
+{
+"id": "462",
+"name": "NASA1001-NASA Try Me Space Shuttle with Light & So",
+"barcode": "710413202471",
+"tickets": 1360,
+"department": "Redemption"
+},
+{
+"id": "463",
+"name": "LI1642-Sonic The Hedgehog Travel Color Sketcher",
+"barcode": "710413204888",
+"tickets": 1300,
+"department": "Redemption"
+},
+{
+"id": "464",
+"name": "LI1646-Sonic The Hedgehog Electronic Doodle Board",
+"barcode": "710413205007",
+"tickets": 2400,
+"department": "Redemption"
+},
+{
+"id": "465",
+"name": "TY4146-Skydiver Parachutist 4in Asst (24pcs)",
+"barcode": "721003181359",
+"tickets": 460,
+"department": "Redemption"
+},
+{
+"id": "466",
+"name": "TAHG-6-4755-Neon Tabletop Billiards/Air Hockey Gam",
+"barcode": "754814047552",
+"tickets": 4500,
+"department": "Redemption"
+},
+{
+"id": "467",
+"name": "Dragonfly Spinner 8in Asst",
+"barcode": "758524368198",
+"tickets": 5,
+"department": "Redemption"
+},
+{
+"id": "468",
+"name": "BANTAM 3 BLASTER WRAPS",
+"barcode": "7692590405084",
+"tickets": 4000,
+"department": "Redemption"
+},
+{
+"id": "469",
+"name": "30904VSV-HEDBANZ LIGHTSPEED",
+"barcode": "778988456040",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "470",
+"name": "EL0764-Wireless Portable Rose Gold LED 2.5in Speak",
+"barcode": "789949010010",
+"tickets": 2080,
+"department": "Redemption"
+},
+{
+"id": "471",
+"name": "EL0602-Bluetooth Mini Light-Up Wireless Speaker-S",
+"barcode": "789949010027",
+"tickets": 2080,
+"department": "Redemption"
+},
+{
+"id": "472",
+"name": "EL0763-Wireless Portable Black LED 2.5in Speaker",
+"barcode": "789949151010",
+"tickets": 2080,
+"department": "Redemption"
+},
+{
+"id": "473",
+"name": "Plush Throw Blue Cove",
+"barcode": "791551612599",
+"tickets": 2500,
+"department": "Redemption"
+},
+{
+"id": "474",
+"name": "Plush Throw Soft Silver",
+"barcode": "791551612667",
+"tickets": 2500,
+"department": "Redemption"
+},
+{
+"id": "475",
+"name": "Plush Throw Teal Ombre",
+"barcode": "791551612759",
+"tickets": 2500,
+"department": "Redemption"
+},
+{
+"id": "476",
+"name": "Xtreme Tech Pod Skinz",
+"barcode": "805106223731",
+"tickets": 1250,
+"department": "Redemption"
+},
+{
+"id": "477",
+"name": "EL0738-Multicolor Lightbar with Multi-Position Bas",
+"barcode": "805106223786",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "478",
+"name": "EL0884-RGB LED Mouse",
+"barcode": "805106227838",
+"tickets": 2080,
+"department": "Redemption"
+},
+{
+"id": "479",
+"name": "XBH9-1030-BLK-XTREME SOUND BLUETOOTH HEADPHONES",
+"barcode": "805106236410",
+"tickets": 4000,
+"department": "Redemption"
+},
+{
+"id": "480",
+"name": "World's Smallest Kerplunk",
+"barcode": "810010990860",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "481",
+"name": "PB757-Big Bang Bubble Blasters",
+"barcode": "810025097578",
+"tickets": 2400,
+"department": "Redemption"
+},
+{
+"id": "482",
+"name": "BSRL777STR-BROOKSTONE 8-INCH STAR RING LIGHT",
+"barcode": "810033216589",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "483",
+"name": "Hydraquench Gray Tumbler",
+"barcode": "810081483957",
+"tickets": 2200,
+"department": "Redemption"
+},
+{
+"id": "484",
+"name": "Hyrdaquench Green Tumbler",
+"barcode": "810081483964",
+"tickets": 2200,
+"department": "Redemption"
+},
+{
+"id": "485",
+"name": "Hydraquench Blue Tumbler",
+"barcode": "810081483971",
+"tickets": 2200,
+"department": "Redemption"
+},
+{
+"id": "486",
+"name": "Hydraquench Black Tumbler",
+"barcode": "810081483995",
+"tickets": 2200,
+"department": "Redemption"
+},
+{
+"id": "487",
+"name": "Hydraquench White Tumbler",
+"barcode": "810081484008",
+"tickets": 2200,
+"department": "Redemption"
+},
+{
+"id": "488",
+"name": "Bouncing Link 4 Game",
+"barcode": "810103053113",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "489",
+"name": "Mix N Twist Slime (16 Piece Set)",
+"barcode": "810103055346",
+"tickets": 1720,
+"department": "Redemption"
+},
+{
+"id": "490",
+"name": "Mix N' Twist Slime (16 Piece Set)",
+"barcode": "810103055353",
+"tickets": 1720,
+"department": "Redemption"
+},
+{
+"id": "491",
+"name": "LI0321-Cool Things Puppy Club Blind Bag (48pcs)",
+"barcode": "810600027457",
+"tickets": 350,
+"department": "Redemption"
+},
+{
+"id": "492",
+"name": "5A1BK0160N7F3-AND1 Basketball",
+"barcode": "812350224308",
+"tickets": 3000,
+"department": "Redemption"
+},
+{
+"id": "493",
+"name": "DB363003-eFrutti® Gummi Cupcakes Display Box (60pc",
+"barcode": "813805000034",
+"tickets": 60,
+"department": "Redemption"
+},
+{
+"id": "494",
+"name": "363233-eFrutti Gummi Lunch Bag (12ct)",
+"barcode": "813805002298",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "495",
+"name": "363246-EFrutti Gummi Movie Tray Pack (12ct)",
+"barcode": "813805002328",
+"tickets": 550,
+"department": "Redemption"
+},
+{
+"id": "496",
+"name": "DBMINIBURGER-eFrutti Gummi Mini Burgers Display B",
+"barcode": "813805005008",
+"tickets": 70,
+"department": "Redemption"
+},
+{
+"id": "497",
+"name": "Beetlejuice POP Figure",
+"barcode": "830395022666",
+"tickets": 4000,
+"department": "Redemption"
+},
+{
+"id": "498",
+"name": "Flying Crystal Ball 2pk",
+"barcode": "832313784977",
+"tickets": 3000,
+"department": "Redemption"
+},
+{
+"id": "499",
+"name": "NV0133-Stretchi Pugs Asst (12pcs)",
+"barcode": "834249006734",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "500",
+"name": "1412-Flip-a-Zoo Magic Tails Plush",
+"barcode": "840060214128",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "501",
+"name": "Wooden Tower Tumble",
+"barcode": "840287933857",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "502",
+"name": "Beetlejuice Tumbler",
+"barcode": "840298941612",
+"tickets": 5000,
+"department": "Redemption"
+},
+{
+"id": "503",
+"name": "LI0263-Nerf Glow-In-the-Dark Disc Launcher (36pcs)",
+"barcode": "840356106441",
+"tickets": 525,
+"department": "Redemption"
+},
+{
+"id": "504",
+"name": "LI1681-Monster Jam Tiny Treadz Blind Bag (36pcs)",
+"barcode": "840356109190",
+"tickets": 525,
+"department": "Redemption"
+},
+{
+"id": "505",
+"name": "LI0753-Nerf Mini Missile Dart Hand Launcher Blind",
+"barcode": "840356109442",
+"tickets": 450,
+"department": "Redemption"
+},
+{
+"id": "506",
+"name": "570979-Squishy Carrots",
+"barcode": "840359709793",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "507",
+"name": "571208-Squishy Ducks",
+"barcode": "840359712083",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "508",
+"name": "571209-Squishy Eggs",
+"barcode": "840359712090",
+"tickets": 1800,
+"department": "Redemption"
+},
+{
+"id": "509",
+"name": "TG1017-Ping Pong 6in Shooter",
+"barcode": "841175120571",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "510",
+"name": "GR1062-Butterfly Shape Make Up Beauty Set 8in",
+"barcode": "841175126757",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "511",
+"name": "MK1030-Butterfly Make Up Beauty Set Asst",
+"barcode": "841175140999",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "512",
+"name": "TG1014-Ping Pong 6in Shooter",
+"barcode": "841175162144",
+"tickets": 600,
+"department": "Redemption"
+},
+{
+"id": "513",
+"name": "091SB-LIPLICIOUS LIP GLOSS",
+"barcode": "842817078861",
+"tickets": 1500,
+"department": "Redemption"
+},
+{
+"id": "514",
+"name": "Red Alien Plush",
+"barcode": "842993196694",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "515",
+"name": "340404-Green Dino Plush",
+"barcode": "842993196779",
+"tickets": 175,
+"department": "Redemption"
+},
+{
+"id": "516",
+"name": "LI0468-Zomlings In the Town Series 2 Blind House",
+"barcode": "8431618003442",
+"tickets": 200,
+"department": "Redemption"
+},
+{
+"id": "517",
+"name": "B3976A23293-SHARPER IMAGE FLY AND DRIVE DRONE",
+"barcode": "843479149494",
+"tickets": 7500,
+"department": "Redemption"
+},
+{
+"id": "518",
+"name": "Bionik BNK-9083 PS5 Pro Kit with Headset Charge Ba",
+"barcode": "845620090839",
+"tickets": 32500,
+"department": "Redemption"
+},
+{
+"id": "519",
+"name": "3-Pack Cotton Candy Peeps",
+"barcode": "850039847462",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "520",
+"name": "TG1078A-Light-Up Crank Bubble Shooter",
+"barcode": "857278134537",
+"tickets": 825,
+"department": "Redemption"
+},
+{
+"id": "521",
+"name": "GDX02010525S-OFF ROAD TRUCK TOYOTA TACOMA RC",
+"barcode": "883788610148",
+"tickets": 4500,
+"department": "Redemption"
+},
+{
+"id": "522",
+"name": "GDX02010525S-RAPID SPRINTER RC CAR",
+"barcode": "883788960854",
+"tickets": 6000,
+"department": "Redemption"
+},
+{
+"id": "523",
+"name": "96165-RC Dune Smasher",
+"barcode": "883788961653",
+"tickets": 5500,
+"department": "Redemption"
+},
+{
+"id": "524",
+"name": "Ocean Fun Cra-Z-Sand Kit",
+"barcode": "884920195851",
+"tickets": 2250,
+"department": "Redemption"
+},
+{
+"id": "525",
+"name": "Slinky Giant Rainbow",
+"barcode": "886144031700",
+"tickets": 4000,
+"department": "Redemption"
+},
+{
+"id": "526",
+"name": "Disney Fozen 15\" Olaf Plush",
+"barcode": "886144325564",
+"tickets": 2500,
+"department": "Redemption"
+},
+{
+"id": "527",
+"name": "LI0458-Stitch Figure Asst",
+"barcode": "886144462689",
+"tickets": 850,
+"department": "Redemption"
+},
+{
+"id": "528",
+"name": "BS2041-Topps Baseball Updates Retail Box 2023 (20",
+"barcode": "887521114313",
+"tickets": 850,
+"department": "Redemption"
+},
+{
+"id": "529",
+"name": "Topps Baseball Series 1 Blaster Box 2023 (7",
+"barcode": "887521115181",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "530",
+"name": "GND92-HOT WHEELS STUNT TRACKS",
+"barcode": "887961868180",
+"tickets": 6000,
+"department": "Redemption"
+},
+{
+"id": "531",
+"name": "LI1052-Star Wars The Mandalorian Plush 11in",
+"barcode": "887961938814",
+"tickets": 5000,
+"department": "Redemption"
+},
+{
+"id": "532",
+"name": "LED Black Light Strip 39in USB Powered",
+"barcode": "888255248145",
+"tickets": 1400,
+"department": "Redemption"
+},
+{
+"id": "533",
+"name": "Light Up Spring Top",
+"barcode": "A204",
+"tickets": 650,
+"department": "Redemption"
+},
+{
+"id": "534",
+"name": "Frooties/Tootsie Roll",
+"barcode": "A262",
+"tickets": 10,
+"department": "Redemption"
+},
+{
+"id": "535",
+"name": "HI-Chew Fruit Candy",
+"barcode": "A263",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "536",
+"name": "Smarties Packet",
+"barcode": "A268",
+"tickets": 15,
+"department": "Redemption"
+},
+{
+"id": "537",
+"name": "Pixy Stick Assorted",
+"barcode": "A269",
+"tickets": 30,
+"department": "Redemption"
+},
+{
+"id": "538",
+"name": "Neon Friendship Bracelets",
+"barcode": "A270",
+"tickets": 15,
+"department": "Redemption"
+},
+{
+"id": "539",
+"name": "2.25\" Bendable Figures",
+"barcode": "A273",
+"tickets": 120,
+"department": "Redemption"
+},
+{
+"id": "540",
+"name": "2\" Water Splash Ball",
+"barcode": "A274",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "541",
+"name": "Neon Coil Bracelet",
+"barcode": "A277",
+"tickets": 80,
+"department": "Redemption"
+},
+{
+"id": "542",
+"name": "Assorted Tattoos",
+"barcode": "A279",
+"tickets": 15,
+"department": "Redemption"
+},
+{
+"id": "543",
+"name": "Hand Spinner",
+"barcode": "A281",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "544",
+"name": "Assorted Plush",
+"barcode": "A294",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "545",
+"name": "Random Assort Plush",
+"barcode": "A296",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "546",
+"name": "Capsule with Figure",
+"barcode": "A297",
+"tickets": 80,
+"department": "Redemption"
+},
+{
+"id": "547",
+"name": "Discount Bin",
+"barcode": "A298",
+"tickets": 20,
+"department": "Redemption"
+},
+{
+"id": "548",
+"name": "Halloween Glasses",
+"barcode": "A352",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "549",
+"name": "Lollipops Assorted Flavors",
+"barcode": "A358",
+"tickets": 5,
+"department": "Redemption"
+},
+{
+"id": "550",
+"name": "UNASSIGNED",
+"barcode": "A452",
+"tickets": 1,
+"department": "Redemption"
+},
+{
+"id": "551",
+"name": "Peanut Blanket",
+"barcode": "A461",
+"tickets": 8000,
+"department": "Redemption"
+},
+{
+"id": "552",
+"name": "RC Baja NewBright",
+"barcode": "A561",
+"tickets": 9000,
+"department": "Redemption"
+},
+{
+"id": "553",
+"name": "YFX5625-Flashing Cup",
+"barcode": "A589",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "554",
+"name": "16\" Plush Gummy Bears",
+"barcode": "A591",
+"tickets": 3000,
+"department": "Redemption"
+},
+{
+"id": "555",
+"name": "SQ1270-Squishy 3in Asst",
+"barcode": "A593",
+"tickets": 180,
+"department": "Redemption"
+},
+{
+"id": "556",
+"name": "Candy Blankets",
+"barcode": "A622",
+"tickets": 7500,
+"department": "Redemption"
+},
+{
+"id": "557",
+"name": "Branded T-Shirts",
+"barcode": "A627",
+"tickets": 1200,
+"department": "Redemption"
+},
+{
+"id": "558",
+"name": "Branded Small Tote Bag",
+"barcode": "A628",
+"tickets": 800,
+"department": "Redemption"
+},
+{
+"id": "559",
+"name": "Branded Large Tote Bag",
+"barcode": "A629",
+"tickets": 1000,
+"department": "Time Play"
+},
+{
+"id": "560",
+"name": "Branded Koozies",
+"barcode": "A630",
+"tickets": 1000,
+"department": "Redemption"
+},
+{
+"id": "561",
+"name": "12\" Inflatable Beach Ball",
+"barcode": "A636",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "562",
+"name": "Beetlejuice Lollipop",
+"barcode": "A637",
+"tickets": 400,
+"department": "Redemption"
+},
+{
+"id": "563",
+"name": "Skittles Tube 12\"inch",
+"barcode": "A728",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "564",
+"name": "WEEOB-Wee Ones Bulk (100pcs)",
+"barcode": "ACA3B",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "565",
+"name": "ALPAB-Alpaca Squishes (100pcs)",
+"barcode": "ALPAB",
+"tickets": 30,
+"department": "Redemption"
+},
+{
+"id": "566",
+"name": "ANYOB-Animal Yo-Yo Asst (100pcs)",
+"barcode": "ANYOB",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "567",
+"name": "ARMY2-Army 2in Soldiers (144 pcs)",
+"barcode": "ARMY2",
+"tickets": 10,
+"department": "Redemption"
+},
+{
+"id": "568",
+"name": "BLOWTOP-Air-Powered Spinning Tops 1.5in (144pcs)",
+"barcode": "BLOWTOP",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "569",
+"name": "BOKCB-Bok Choy Boy Figures Bulk (100pcs)",
+"barcode": "BOKCB",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "570",
+"name": "BRBBEACH-Barbie Beach Doll Assortment",
+"barcode": "BRBBEACH",
+"tickets": 2300,
+"department": "Redemption"
+},
+{
+"id": "571",
+"name": "0GMIX7-Dinosaur 5in Plush Asst (8pc)",
+"barcode": "BTJLOP123",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "572",
+"name": "Smarties Packets",
+"barcode": "C28",
+"tickets": 10,
+"department": "Redemption"
+},
+{
+"id": "573",
+"name": "COIL80-Neon 80mm Coil Spring (12 pcs)",
+"barcode": "COIL80",
+"tickets": 110,
+"department": "Redemption"
+},
+{
+"id": "574",
+"name": "COILB-Transparent Coil Spring Bulk 30mm (100pcs)",
+"barcode": "COILB",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "575",
+"name": "DUC2B-Glitter Ducklings 1.75in Bag (100pcs)",
+"barcode": "DUC2B",
+"tickets": 60,
+"department": "Redemption"
+},
+{
+"id": "576",
+"name": "DUC3B-Ducklings 1.5in Series 3 Asst (100 pcs)",
+"barcode": "DUC3B",
+"tickets": 75,
+"department": "Redemption"
+},
+{
+"id": "577",
+"name": "FIPOCE-Fidget Poppers in 2in Capsules (250 pcs)",
+"barcode": "fipoce",
+"tickets": 80,
+"department": "Redemption"
+},
+{
+"id": "578",
+"name": "FLINB-Flingshot Animals Asst (100pcs)",
+"barcode": "FLINB",
+"tickets": 30,
+"department": "Redemption"
+},
+{
+"id": "579",
+"name": "FLTOB-Flipping Tops Asst (100pcs)",
+"barcode": "FLTOB",
+"tickets": 30,
+"department": "Redemption"
+},
+{
+"id": "580",
+"name": "FRIEB-Friendship Bracelets in Bulk Bag (1000pcs)",
+"barcode": "FRIEB",
+"tickets": 15,
+"department": "Redemption"
+},
+{
+"id": "581",
+"name": "GOGAME-Hasbro Grab & Go Game Assorted (4 pcs)",
+"barcode": "GOGAME",
+"tickets": 2400,
+"department": "Redemption"
+},
+{
+"id": "582",
+"name": "GR1050-Candy Scented Rainbow Pen Asst",
+"barcode": "GR1050",
+"tickets": 250,
+"department": "Redemption"
+},
+{
+"id": "583",
+"name": "HWCAR1-Hot Wheels Cars (1:64)",
+"barcode": "HWCAR1",
+"tickets": 650,
+"department": "Redemption"
+},
+{
+"id": "584",
+"name": "LI0458-Stitch Figure Asst",
+"barcode": "LI0458",
+"tickets": 840,
+"department": "Redemption"
+},
+{
+"id": "585",
+"name": "LI0652-Disney Glitter Putty Asst",
+"barcode": "LI0652",
+"tickets": 700,
+"department": "Redemption"
+},
+{
+"id": "586",
+"name": "LI0656-Disney Mickey and Minnie Styro Putty Asst",
+"barcode": "LI0656",
+"tickets": 900,
+"department": "Redemption"
+},
+{
+"id": "587",
+"name": "LIUNB-Lil Unicorns (100pcs)",
+"barcode": "LIUNB",
+"tickets": 30,
+"department": "Redemption"
+},
+{
+"id": "588",
+"name": "MABAB-Maze Balls 2in (100pcs)",
+"barcode": "MABAB",
+"tickets": 75,
+"department": "Redemption"
+},
+{
+"id": "589",
+"name": "MK0023-Licensed Lip Balm 3Pk Asst",
+"barcode": "MK0023",
+"tickets": 680,
+"department": "Redemption"
+},
+{
+"id": "590",
+"name": "MK1170-Trendy Lip Balm Asst (24pcs)",
+"barcode": "MK1170",
+"tickets": 460,
+"department": "Redemption"
+},
+{
+"id": "591",
+"name": "MRACB-Mini Race Cars in Bulk Bag (100pcs)",
+"barcode": "MRACB",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "592",
+"name": "MYTHB-Myth Mix Figurines (100pcs)",
+"barcode": "MYTHB",
+"tickets": 45,
+"department": "Redemption"
+},
+{
+"id": "593",
+"name": "NOYOB-Noodle Yo-Yos Asst (100pcs)",
+"barcode": "NOYOB",
+"tickets": 10,
+"department": "Redemption"
+},
+{
+"id": "594",
+"name": "NOYOC-Noodle Yo-Yos 2in Capsules (250 pcs)",
+"barcode": "NOYOC",
+"tickets": 0,
+"department": "Redemption"
+},
+{
+"id": "595",
+"name": "NV0037-Ice Cream 6.5in Shooters (12 pcs)",
+"barcode": "NV0037",
+"tickets": 150,
+"department": "Redemption"
+},
+{
+"id": "596",
+"name": "OCS2B-Octo Squishies Series 2 Toys in Bulk Bag (10",
+"barcode": "OCS2B",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "597",
+"name": "PAW Patrol Figures Rubber Figures",
+"barcode": "PAW6B",
+"tickets": 40,
+"department": "Redemption"
+},
+{
+"id": "598",
+"name": "POO2B-Unicorn Poop-sters Figurines 1in Asst (100pc",
+"barcode": "POO2B",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "599",
+"name": "POOPB-Poop-sters Figurines Asst (100pcs)",
+"barcode": "POOPB",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "600",
+"name": "RUA28B-Round Farm Animals 2in (50 pcs)",
+"barcode": "RUA28B",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "601",
+"name": "RUA2B-PuppyPalz Dogs 2in-3in Asst (50pcs)",
+"barcode": "RUA2B",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "602",
+"name": "RUA8B-Mushrooms 2.5in (50 pcs)",
+"barcode": "RUA8B",
+"tickets": 80,
+"department": "Redemption"
+},
+{
+"id": "603",
+"name": "RUD1B-Rubber Ducks Series 1 - 2in (50pcs)",
+"barcode": "RUD1B",
+"tickets": 60,
+"department": "Redemption"
+},
+{
+"id": "604",
+"name": "RUD2B-Rubber Ducks Series 2 - 2in (50pcs)",
+"barcode": "RUD2B",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "605",
+"name": "RUD37B-Assorted Duck Collection (25 Styles) 2in (5",
+"barcode": "RUD37B",
+"tickets": 75,
+"department": "Redemption"
+},
+{
+"id": "606",
+"name": "RUD38B-Rubber Marble Color Ducks 2in (50pcs)",
+"barcode": "RUD38B",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "607",
+"name": "RUD61B-Rubber Dumpling Ducks - 2in (50pcs)",
+"barcode": "RUD61B",
+"tickets": 100,
+"department": "Redemption"
+},
+{
+"id": "608",
+"name": "SBA3B-Soccer 1.1in Spinner Balls Asst (100pcs)",
+"barcode": "SBA3B",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "609",
+"name": "SBA4B-Sports 1.1in Spinner Balls 30mm Asst (100pcs",
+"barcode": "SBA4B",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "610",
+"name": "SBA5B-Sports Spinner Balls 50mm Asst (100pcs)",
+"barcode": "SBA5B",
+"tickets": 40,
+"department": "Redemption"
+},
+{
+"id": "611",
+"name": "SQSN7B-Squishy Octopus 2in Asst (50pcs)",
+"barcode": "SQSN7B",
+"tickets": 75,
+"department": "Redemption"
+},
+{
+"id": "612",
+"name": "STDIB-Stretch Dinosaurs (100pcs)",
+"barcode": "STDIB",
+"tickets": 25,
+"department": "Redemption"
+},
+{
+"id": "613",
+"name": "WAR113B-Justice League Sitting Chibi 2in Asst (50p",
+"barcode": "WAR113B",
+"tickets": 125,
+"department": "Redemption"
+},
+{
+"id": "614",
+"name": "WAR66B-DC Comics Logo Wristbands in Bulk Bag (100p",
+"barcode": "WAR66B",
+"tickets": 50,
+"department": "Redemption"
+},
+{
+"id": "615",
+"name": "YOYOB-Stretchy Yo-Yo Balls in Bulk Bag (100pcs)",
+"barcode": "YOYOB",
+"tickets": 50,
+"department": "Redemption"
+}
+]
