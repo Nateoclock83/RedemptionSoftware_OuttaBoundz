@@ -86,6 +86,7 @@ function LabelFace({
   size,
   showTickets,
   showCode,
+  edge,
 }: {
   name: string
   barcode: string
@@ -93,13 +94,14 @@ function LabelFace({
   size: LabelSize
   showTickets: boolean
   showCode: boolean
+  edge: number
 }) {
   return (
     <div
       style={{
         width: `${size.width}in`,
         height: `${size.height}in`,
-        padding: "0.06in 0.1in",
+        padding: `0.06in ${edge}in`,
         boxSizing: "border-box",
         display: "flex",
         flexDirection: "column",
@@ -156,6 +158,8 @@ export default function LabelPrinter() {
   const [sizeId, setSizeId] = useState(LABEL_SIZES[0].id)
   const [showTickets, setShowTickets] = useState(true)
   const [showCode, setShowCode] = useState(true)
+  // Extra space at the label ends — DYMO printers can't print right to the edge
+  const [edge, setEdge] = useState(0.2)
   const [previewKey, setPreviewKey] = useState<string | null>(null)
   const [message, setMessage] = useState<{ kind: "ok" | "error"; text: string } | null>(null)
   const [mounted, setMounted] = useState(false)
@@ -174,6 +178,7 @@ export default function LabelPrinter() {
       if (s.sizeId && LABEL_SIZES.some((l) => l.id === s.sizeId)) setSizeId(s.sizeId)
       if (typeof s.showTickets === "boolean") setShowTickets(s.showTickets)
       if (typeof s.showCode === "boolean") setShowCode(s.showCode)
+      if (typeof s.edge === "number") setEdge(s.edge)
       const q = JSON.parse(localStorage.getItem(QUEUE_KEY) ?? "[]")
       if (Array.isArray(q)) setQueue(q)
     } catch {
@@ -186,12 +191,12 @@ export default function LabelPrinter() {
   useEffect(() => {
     if (!mounted) return
     try {
-      localStorage.setItem(SETTINGS_KEY, JSON.stringify({ sizeId, showTickets, showCode }))
+      localStorage.setItem(SETTINGS_KEY, JSON.stringify({ sizeId, showTickets, showCode, edge }))
       localStorage.setItem(QUEUE_KEY, JSON.stringify(queue))
     } catch {
       // ignore
     }
-  }, [mounted, sizeId, showTickets, showCode, queue])
+  }, [mounted, sizeId, showTickets, showCode, edge, queue])
 
   // Search: every word must match the name or barcode. An exact barcode (scanned) goes first.
   const results = useMemo(() => {
@@ -440,6 +445,21 @@ export default function LabelPrinter() {
                   </SelectContent>
                 </Select>
               </div>
+              <div className="space-y-1 sm:col-span-2">
+                <Label>Edge margin (raise if text gets cut off at the ends)</Label>
+                <Select value={String(edge)} onValueChange={(v) => setEdge(Number(v))}>
+                  <SelectTrigger>
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent>
+                    {[0.1, 0.15, 0.2, 0.25, 0.3, 0.4].map((v) => (
+                      <SelectItem key={v} value={String(v)}>
+                        {v}"{v === 0.2 ? " (default)" : ""}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              </div>
               <label className="flex items-center gap-2 text-sm">
                 <input type="checkbox" checked={showTickets} onChange={(e) => setShowTickets(e.target.checked)} />
                 Show ticket value
@@ -462,6 +482,7 @@ export default function LabelPrinter() {
                       size={size}
                       showTickets={showTickets}
                       showCode={showCode}
+                      edge={edge}
                     />
                   </div>
                 </div>
@@ -510,6 +531,7 @@ export default function LabelPrinter() {
                   size={size}
                   showTickets={showTickets}
                   showCode={showCode}
+                  edge={edge}
                 />
               </div>
             ))}
