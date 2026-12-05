@@ -56,6 +56,7 @@ export default function Navigation() {
     { name: "DPL Export Tool", href: "/" },
     { name: "Quick Product Entry", href: "/quick-entry" },
     { name: "Redemption Manager", href: "/redemption-manager" },
+    { name: "Print Labels", href: "/labels" },
   ]
 
   return (
