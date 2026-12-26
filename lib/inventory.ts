@@ -237,5 +237,88 @@ export async function parseXlsx(buf: ArrayBuffer): Promise<string[][]> {
 export async function parseInventoryFile(file: File): Promise<InventoryItem[]> {
   if (/\.xlsx$/i.test(file.name)) return rowsToInventory(await parseXlsx(await file.arrayBuffer()))
   if (/\.(csv|txt)$/i.test(file.name)) return rowsToInventory(parseCsv(await file.text()))
-  throw new Error("Please choose an .xlsx or .csv file.")
+  throw new Error("Please choose an .xlsx or .csv file. (For a vendor .dpl file, use Upload vendor DPL.)")
+}
+
+// ---------- Vendor DPL files ----------
+// Same file the vendor sends for Intercard. Line 1 is "00-VENDOR,ORDER#"; each
+// item line is: UPC,Description,UnitType,Qty,TotalCost,TicketValue,ItemsPerUnit,UnitCost,Type
+
+export interface DplItem {
+  barcode: string
+  name: string
+  tickets: number
+  quantity: number
+  type: string
+}
+
+export interface DplFile {
+  vendor: string
+  order: string
+  items: DplItem[]
+}
+
+export function parseDpl(text: string): DplFile {
+  const lines = text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean)
+  let vendor = ""
+  let order = ""
+  const items: DplItem[] = []
+  for (const line of lines) {
+    const f = line.split(",").map((x) => x.trim())
+    if (/^00-/.test(f[0])) {
+      vendor = f[0].slice(3)
+      order = f[1] ?? ""
+      continue
+    }
+    if (f.length < 9) continue // not an item line
+    // Description may itself contain commas: it's everything between the UPC and the last 7 fields
+    const tail = f.slice(-7)
+    const name = clean(f.slice(1, f.length - 7).join(","))
+    const barcode = clean(f[0])
+    if (!barcode) continue
+    items.push({
+      barcode,
+      name,
+      quantity: Number(tail[1]) || 0,
+      tickets: Math.round(Number(tail[3]) || 0),
+      type: tail[6] ?? "",
+    })
+  }
+  if (!items.length) throw new Error("No items found in that DPL file.")
+  return { vendor, order, items }
+}
+
+export interface MergeResult {
+  inventory: InventoryItem[]
+  added: InventoryItem[]
+  updated: InventoryItem[]
+}
+
+/** Adds new items and updates the name/ticket value of ones already in inventory (matched by barcode). */
+export function mergeDpl(inventory: InventoryItem[], dpl: DplFile): MergeResult {
+  const next = inventory.map((it) => ({ ...it }))
+  const byCode = new Map(next.map((it) => [it.barcode.toLowerCase(), it]))
+  const added: InventoryItem[] = []
+  const updated: InventoryItem[] = []
+  let idSeq = Date.now()
+  for (const d of dpl.items) {
+    const existing = byCode.get(d.barcode.toLowerCase())
+    if (existing) {
+      existing.tickets = d.tickets
+      if (d.name) existing.name = d.name
+      updated.push(existing)
+    } else {
+      const item: InventoryItem = {
+        id: `dpl-${idSeq++}`,
+        name: d.name,
+        barcode: d.barcode,
+        tickets: d.tickets,
+        department: "Redemption",
+      }
+      next.push(item)
+      byCode.set(d.barcode.toLowerCase(), item)
+      added.push(item)
+    }
+  }
+  return { inventory: next, added, updated }
 }

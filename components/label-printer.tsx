@@ -3,7 +3,7 @@
 import type React from "react"
 import { useEffect, useMemo, useRef, useState } from "react"
 import { createPortal } from "react-dom"
-import { Minus, Plus, Printer, Search, Trash2, Upload, RotateCcw, X } from "lucide-react"
+import { Minus, Plus, Printer, Search, Trash2, Upload, RotateCcw, X, PackagePlus } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -16,6 +16,8 @@ import {
   type InventoryMeta,
   loadSavedInventory,
   parseInventoryFile,
+  parseDpl,
+  mergeDpl,
   resetInventory,
   saveInventory,
 } from "@/lib/inventory"
@@ -165,6 +167,14 @@ export default function LabelPrinter() {
   const [mounted, setMounted] = useState(false)
   const searchRef = useRef<HTMLInputElement>(null)
   const fileRef = useRef<HTMLInputElement>(null)
+  const dplRef = useRef<HTMLInputElement>(null)
+  const [received, setReceived] = useState<{
+    vendor: string
+    order: string
+    fileName: string
+    added: InventoryItem[]
+    updated: InventoryItem[]
+  } | null>(null)
 
   const size = LABEL_SIZES.find((s) => s.id === sizeId) ?? LABEL_SIZES[0]
 
@@ -255,6 +265,48 @@ export default function LabelPrinter() {
     }
   }
 
+  // Vendor DPL: add the order's items to our inventory so labels can be printed
+  const handleDpl = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const files = Array.from(e.target.files ?? [])
+    e.target.value = ""
+    if (!files.length) return
+    try {
+      let current = inventory
+      const added: InventoryItem[] = []
+      const updated: InventoryItem[] = []
+      const orders: string[] = []
+      let vendor = ""
+      for (const file of files) {
+        const dpl = parseDpl(await file.text())
+        const result = mergeDpl(current, dpl)
+        current = result.inventory
+        added.push(...result.added)
+        updated.push(...result.updated)
+        vendor = dpl.vendor || vendor
+        orders.push(dpl.order || file.name)
+      }
+      const source = `${meta?.source ?? "built-in list"} + order ${orders.join(", ")}`
+      setInventory(current)
+      saveInventory(current, source)
+      setMeta({ source, loadedAt: new Date().toISOString() })
+      setReceived({ vendor, order: orders.join(", "), fileName: files.map((f) => f.name).join(", "), added, updated })
+      setMessage({
+        kind: "ok",
+        text: `Order ${orders.join(", ")}: ${added.length} new item${added.length === 1 ? "" : "s"} added, ${updated.length} already in inventory (ticket values updated).`,
+      })
+    } catch (err) {
+      setMessage({ kind: "error", text: err instanceof Error ? err.message : "Couldn't read that DPL file." })
+    }
+  }
+
+  const addReceivedToQueue = () => {
+    if (!received) return
+    for (const it of [...received.added, ...received.updated]) {
+      const latest = inventory.find((x) => x.barcode === it.barcode) ?? it
+      addToQueue(latest)
+    }
+  }
+
   const handleReset = () => {
     resetInventory()
     const { items } = loadSavedInventory()
@@ -279,6 +331,70 @@ export default function LabelPrinter() {
           </AlertDescription>
         </Alert>
       )}
+
+      {/* ---------- Receive a vendor order ---------- */}
+      <Card>
+        <CardHeader className="flex flex-row items-start justify-between gap-4 space-y-0">
+          <div className="space-y-1.5">
+            <CardTitle>Receive vendor order</CardTitle>
+            <CardDescription>
+              Upload the vendor&apos;s DPL file (the same one you import into Intercard). New items are added to this
+              inventory so you can print their labels.
+            </CardDescription>
+          </div>
+          <input ref={dplRef} type="file" accept=".dpl,.txt,.csv" multiple className="hidden" onChange={handleDpl} />
+          <Button onClick={() => dplRef.current?.click()}>
+            <PackagePlus className="mr-2 h-4 w-4" /> Upload vendor DPL
+          </Button>
+        </CardHeader>
+        {received && (
+          <CardContent className="space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+              <span className="text-gray-600">
+                {received.vendor && <strong>{received.vendor}</strong>} order {received.order} —{" "}
+                {received.added.length} new, {received.updated.length} already on file
+              </span>
+              <span className="flex gap-2">
+                <Button size="sm" onClick={addReceivedToQueue}>
+                  <Plus className="mr-1 h-3 w-3" /> Add all {received.added.length + received.updated.length} to print list
+                </Button>
+                <Button size="sm" variant="ghost" onClick={() => setReceived(null)}>
+                  Close
+                </Button>
+              </span>
+            </div>
+            <ul className="max-h-[240px] divide-y overflow-y-auto rounded-md border">
+              {[
+                ...received.added.map((it) => ({ it, isNew: true })),
+                ...received.updated.map((it) => ({ it, isNew: false })),
+              ].map(({ it, isNew }) => (
+                <li key={`${isNew}-${it.barcode}`}>
+                  <button
+                    onClick={() => addToQueue(inventory.find((x) => x.barcode === it.barcode) ?? it)}
+                    className="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-gray-50"
+                  >
+                    <span
+                      className={`rounded px-1.5 py-0.5 text-[10px] font-bold uppercase ${
+                        isNew ? "bg-green-100 text-green-800" : "bg-gray-100 text-gray-600"
+                      }`}
+                    >
+                      {isNew ? "New" : "On file"}
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <div className="truncate text-sm font-medium">{it.name}</div>
+                      <div className="font-mono text-xs text-gray-500">{it.barcode}</div>
+                    </div>
+                    <span className="whitespace-nowrap text-sm font-semibold text-gray-700">
+                      {it.tickets.toLocaleString()} tix
+                    </span>
+                    <Plus className="h-4 w-4 text-gray-400" />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </CardContent>
+        )}
+      </Card>
 
       <div className="grid gap-6 lg:grid-cols-2">
         {/* ---------- Search ---------- */}
