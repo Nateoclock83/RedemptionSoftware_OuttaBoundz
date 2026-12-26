@@ -322,3 +322,47 @@ export function mergeDpl(inventory: InventoryItem[], dpl: DplFile): MergeResult 
   }
   return { inventory: next, added, updated }
 }
+
+// ---------- Shared (server) inventory ----------
+// "off" = server storage not set up; the page falls back to this browser only.
+export type SharedStatus = "on" | "off" | "error"
+
+export async function fetchSharedInventory(): Promise<{
+  status: SharedStatus
+  data: { items: InventoryItem[]; meta: InventoryMeta } | null
+}> {
+  try {
+    const res = await fetch("/api/inventory", { cache: "no-store" })
+    if (res.status === 501) return { status: "off", data: null }
+    if (!res.ok) return { status: "error", data: null }
+    const json = await res.json()
+    const data = json?.data
+    return { status: "on", data: data && Array.isArray(data.items) && data.items.length ? data : null }
+  } catch {
+    return { status: "error", data: null }
+  }
+}
+
+export async function saveSharedInventory(items: InventoryItem[], source: string): Promise<SharedStatus> {
+  try {
+    const res = await fetch("/api/inventory", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ items, source }),
+    })
+    if (res.status === 501) return "off"
+    return res.ok ? "on" : "error"
+  } catch {
+    return "error"
+  }
+}
+
+export async function clearSharedInventory(): Promise<SharedStatus> {
+  try {
+    const res = await fetch("/api/inventory", { method: "DELETE" })
+    if (res.status === 501) return "off"
+    return res.ok ? "on" : "error"
+  } catch {
+    return "error"
+  }
+}
