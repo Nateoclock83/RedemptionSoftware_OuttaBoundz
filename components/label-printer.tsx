@@ -20,6 +20,10 @@ import {
   mergeDpl,
   resetInventory,
   saveInventory,
+  type SharedStatus,
+  fetchSharedInventory,
+  saveSharedInventory,
+  clearSharedInventory,
 } from "@/lib/inventory"
 
 // ---------- Label sizes (DYMO LabelWriter) ----------
@@ -168,6 +172,7 @@ export default function LabelPrinter() {
   const searchRef = useRef<HTMLInputElement>(null)
   const fileRef = useRef<HTMLInputElement>(null)
   const dplRef = useRef<HTMLInputElement>(null)
+  const [shared, setShared] = useState<SharedStatus | "loading">("loading")
   const [received, setReceived] = useState<{
     vendor: string
     order: string
@@ -196,7 +201,36 @@ export default function LabelPrinter() {
     }
     setMounted(true)
     searchRef.current?.focus()
+
+    // Then pull the shared list from the server so every computer matches
+    fetchSharedInventory().then(async ({ status, data }) => {
+      setShared(status)
+      if (status !== "on") return
+      if (data) {
+        setInventory(data.items)
+        setMeta(data.meta)
+        saveInventory(data.items, data.meta.source)
+      } else if (meta) {
+        // Server is empty but this computer has uploads saved — share them
+        setShared(await saveSharedInventory(items, meta.source))
+      }
+    })
   }, [])
+
+  // Saves locally and to the server; reports if the server copy failed
+  const persist = async (items: InventoryItem[], source: string) => {
+    saveInventory(items, source)
+    const status = await saveSharedInventory(items, source)
+    setShared(status)
+    return status
+  }
+
+  const sharedNote = (status: SharedStatus) =>
+    status === "on"
+      ? " Saved for all computers."
+      : status === "off"
+        ? " Saved on this computer only (shared storage isn't set up)."
+        : " Couldn't reach the server — saved on this computer only."
 
   useEffect(() => {
     if (!mounted) return
@@ -257,9 +291,9 @@ export default function LabelPrinter() {
     try {
       const items = await parseInventoryFile(file)
       setInventory(items)
-      saveInventory(items, file.name)
       setMeta({ source: file.name, loadedAt: new Date().toISOString() })
-      setMessage({ kind: "ok", text: `Loaded ${items.length} items from ${file.name}.` })
+      const status = await persist(items, file.name)
+      setMessage({ kind: "ok", text: `Loaded ${items.length} items from ${file.name}.${sharedNote(status)}` })
     } catch (err) {
       setMessage({ kind: "error", text: err instanceof Error ? err.message : "Couldn't read that file." })
     }
@@ -271,7 +305,14 @@ export default function LabelPrinter() {
     e.target.value = ""
     if (!files.length) return
     try {
+      // Start from the latest shared list so two computers don't overwrite each other
       let current = inventory
+      let baseSource = meta?.source ?? "built-in list"
+      const latest = await fetchSharedInventory()
+      if (latest.status === "on" && latest.data) {
+        current = latest.data.items
+        baseSource = latest.data.meta.source
+      }
       const added: InventoryItem[] = []
       const updated: InventoryItem[] = []
       const orders: string[] = []
@@ -285,14 +326,14 @@ export default function LabelPrinter() {
         vendor = dpl.vendor || vendor
         orders.push(dpl.order || file.name)
       }
-      const source = `${meta?.source ?? "built-in list"} + order ${orders.join(", ")}`
+      const source = `${baseSource} + order ${orders.join(", ")}`.slice(-300)
       setInventory(current)
-      saveInventory(current, source)
       setMeta({ source, loadedAt: new Date().toISOString() })
+      const status = await persist(current, source)
       setReceived({ vendor, order: orders.join(", "), fileName: files.map((f) => f.name).join(", "), added, updated })
       setMessage({
         kind: "ok",
-        text: `Order ${orders.join(", ")}: ${added.length} new item${added.length === 1 ? "" : "s"} added, ${updated.length} already in inventory (ticket values updated).`,
+        text: `Order ${orders.join(", ")}: ${added.length} new item${added.length === 1 ? "" : "s"} added, ${updated.length} already in inventory (ticket values updated).${sharedNote(status)}`,
       })
     } catch (err) {
       setMessage({ kind: "error", text: err instanceof Error ? err.message : "Couldn't read that DPL file." })
@@ -307,12 +348,15 @@ export default function LabelPrinter() {
     }
   }
 
-  const handleReset = () => {
+  const handleReset = async () => {
+    if (!window.confirm("Go back to the built-in list on every computer? Items added from DPL uploads will be removed.")) return
     resetInventory()
     const { items } = loadSavedInventory()
     setInventory(items)
     setMeta(null)
-    setMessage({ kind: "ok", text: `Back to the built-in inventory (${items.length} items).` })
+    const status = await clearSharedInventory()
+    setShared(status)
+    setMessage({ kind: "ok", text: `Back to the built-in inventory (${items.length} items).${sharedNote(status)}` })
   }
 
   const totalLabels = queue.reduce((n, e) => n + e.qty, 0)
@@ -460,6 +504,9 @@ export default function LabelPrinter() {
                 {meta
                   ? `Inventory: ${meta.source} (${inventory.length} items, loaded ${new Date(meta.loadedAt).toLocaleDateString()})`
                   : `Inventory: built-in list (${inventory.length} items)`}
+                {shared === "on" && " · shared with all computers"}
+                {shared === "off" && " · this computer only (shared storage not set up)"}
+                {shared === "error" && " · couldn't reach server, showing this computer's copy"}
               </span>
               <span className="flex gap-2">
                 <input ref={fileRef} type="file" accept=".xlsx,.csv" className="hidden" onChange={handleFile} />
