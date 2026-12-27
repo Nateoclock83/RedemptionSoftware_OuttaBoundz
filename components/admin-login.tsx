@@ -3,7 +3,6 @@
 import type React from "react"
 
 import { useState } from "react"
-import { useRouter } from "next/navigation"
 import { Eye, EyeOff, Lock, User, Building2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -17,26 +16,29 @@ export default function AdminLogin() {
   const [showPassword, setShowPassword] = useState(false)
   const [isLoading, setIsLoading] = useState(false)
   const [error, setError] = useState("")
-  const router = useRouter()
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     setIsLoading(true)
     setError("")
 
-    // Simulate authentication delay
-    await new Promise((resolve) => setTimeout(resolve, 1000))
-
-    // Simple authentication check (replace with real authentication)
-    if (username === "Redemption" && password === "3580") {
-      // Store authentication status
-      localStorage.setItem("isAuthenticated", "true")
-      localStorage.setItem("adminUser", username)
-
-      // Redirect to dashboard
-      router.push("/")
-    } else {
-      setError("Invalid username or password")
+    // The server checks the login and sets a secure session cookie
+    try {
+      const res = await fetch("/api/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ username, password }),
+      })
+      if (res.ok) {
+        // Only used to show the name in the menu
+        localStorage.setItem("adminUser", username)
+        window.location.assign("/")
+        return
+      }
+      const data = await res.json().catch(() => null)
+      setError(data?.error ?? "Couldn't sign in. Please try again.")
+    } catch {
+      setError("Couldn't reach the server. Please try again.")
     }
 
     setIsLoading(false)
