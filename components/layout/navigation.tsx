@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { usePathname, useRouter } from "next/navigation"
+import { usePathname } from "next/navigation"
 import { useState, useEffect } from "react"
 import { LogOut, User } from "lucide-react"
 import { cn } from "@/lib/utils"
@@ -16,39 +16,22 @@ import {
 
 export default function Navigation() {
   const pathname = usePathname()
-  const router = useRouter()
-  const [isAuthenticated, setIsAuthenticated] = useState(false)
   const [adminUser, setAdminUser] = useState("")
 
+  // Pages are protected by middleware.ts; this only shows who signed in
   useEffect(() => {
-    // Check authentication status
-    const authStatus = localStorage.getItem("isAuthenticated")
-    const user = localStorage.getItem("adminUser")
+    setAdminUser(localStorage.getItem("adminUser") || "Staff")
+  }, [pathname])
 
-    if (authStatus === "true" && user) {
-      setIsAuthenticated(true)
-      setAdminUser(user)
-    } else if (pathname !== "/login") {
-      // Redirect to login if not authenticated and not already on login page
-      router.push("/login")
-    }
-  }, [pathname, router])
-
-  const handleLogout = () => {
+  const handleLogout = async () => {
+    await fetch("/api/login", { method: "DELETE" }).catch(() => null)
     localStorage.removeItem("isAuthenticated")
     localStorage.removeItem("adminUser")
-    setIsAuthenticated(false)
-    setAdminUser("")
-    router.push("/login")
+    window.location.assign("/login")
   }
 
   // Don't show navigation on login page
   if (pathname === "/login") {
-    return null
-  }
-
-  // Don't show navigation if not authenticated
-  if (!isAuthenticated) {
     return null
   }
 
