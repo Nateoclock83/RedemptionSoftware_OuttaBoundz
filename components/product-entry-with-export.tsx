@@ -1,5 +1,8 @@
 "use client"
 
+import { ticketValueForCost } from "@/lib/ticket-rules"
+import { TicketPriceResult, TicketRulesCheatSheet } from "@/components/ticket-price-helper"
+
 import type React from "react"
 
 import { useState, useRef, useEffect } from "react"
@@ -38,13 +41,6 @@ interface Product {
   isManualTicket: boolean // Add this flag to track if ticket value was manually set
 }
 
-// Define the ticket range intervals
-interface TicketRange {
-  min: number
-  max: number
-  interval: number
-}
-
 export default function ProductEntryWithExport() {
   // State for the form inputs
   const [productName, setProductName] = useState("")
@@ -71,18 +67,6 @@ export default function ProductEntryWithExport() {
 
   // Ref for file download
   const downloadLinkRef = useRef<HTMLAnchorElement>(null)
-
-  // Expanded ticket ranges and intervals
-  const ticketRanges: TicketRange[] = [
-    { min: 0, max: 100, interval: 5 },
-    { min: 100, max: 1000, interval: 25 },
-    { min: 1000, max: 1500, interval: 50 },
-    { min: 1500, max: 2000, interval: 150 },
-    { min: 2000, max: 3000, interval: 200 },
-    { min: 3000, max: 7500, interval: 500 },
-    { min: 7500, max: 15000, interval: 1000 },
-    { min: 15000, max: Number.POSITIVE_INFINITY, interval: 2500 },
-  ]
 
   // Add localStorage key constant
   const STORAGE_KEY = "outtaBoundzProductList"
@@ -116,26 +100,6 @@ export default function ProductEntryWithExport() {
     localStorage.removeItem(STORAGE_KEY)
   }
 
-  // Function to calculate raw ticket amount
-  const calculateRawTicketAmount = (cost: number): number => {
-    // Step 1: Convert price to base ticket value (price ÷ 0.01)
-    const baseTickets = cost / 0.01
-    // Step 2: Apply 3.0x markup
-    return baseTickets * 3.0
-  }
-
-  // Function to round up to the next interval based on ticket ranges
-  const roundUpToInterval = (ticketAmount: number): number => {
-    // Find the appropriate range
-    const range = ticketRanges.find((range) => ticketAmount >= range.min && ticketAmount <= range.max)
-
-    // If no range matches, use the last interval
-    const interval = range ? range.interval : ticketRanges[ticketRanges.length - 1].interval
-
-    // Round up to the next interval
-    return Math.ceil(ticketAmount / interval) * interval
-  }
-
   // Function to calculate unit cost from total cost and items per unit
   const calculateUnitCost = (totalCost: number, itemsPerUnit: number): number => {
     return totalCost / itemsPerUnit
@@ -156,8 +120,7 @@ export default function ProductEntryWithExport() {
     const unitCostValue = Number.parseFloat(unitCost)
 
     // Calculate ticket value based on unit cost
-    const rawTicketAmount = calculateRawTicketAmount(unitCostValue)
-    const finalTicketAmount = roundUpToInterval(rawTicketAmount)
+    const finalTicketAmount = ticketValueForCost(unitCostValue)
 
     // Create new product
     const newProduct: Product = {
@@ -272,8 +235,7 @@ export default function ProductEntryWithExport() {
 
     if (!editingProduct.isManualTicket) {
       // Recalculate ticket value only for automatic mode
-      const rawTicketAmount = calculateRawTicketAmount(editingProduct.unitCost)
-      finalTicketAmount = roundUpToInterval(rawTicketAmount)
+      finalTicketAmount = ticketValueForCost(editingProduct.unitCost)
     }
 
     // Update product in list, preserving the manual ticket flag
@@ -445,8 +407,7 @@ export default function ProductEntryWithExport() {
 
     if (editingProduct.isManualTicket) {
       // Switch back to automatic calculation
-      const rawTicketAmount = calculateRawTicketAmount(editingProduct.unitCost)
-      const finalTicketAmount = roundUpToInterval(rawTicketAmount)
+      const finalTicketAmount = ticketValueForCost(editingProduct.unitCost)
 
       setEditingProduct({
         ...editingProduct,
@@ -541,6 +502,7 @@ export default function ProductEntryWithExport() {
 
               <div className="space-y-2">
                 <Label htmlFor="total-cost">Total Cost ($)</Label>
+                <p className="text-xs text-gray-500">What this line on the invoice or receipt cost, for one unit.</p>
                 <Input
                   id="total-cost"
                   type="number"
@@ -557,6 +519,7 @@ export default function ProductEntryWithExport() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div className="space-y-2">
                 <Label htmlFor="items-per-unit">Items Per Unit</Label>
+                <p className="text-xs text-gray-500">How many prizes are in that unit (e.g. a 12-pack = 12).</p>
                 <Input
                   id="items-per-unit"
                   type="number"
@@ -570,6 +533,7 @@ export default function ProductEntryWithExport() {
 
               <div className="space-y-2">
                 <Label htmlFor="unit-cost">Unit Cost ($)</Label>
+                <p className="text-xs text-gray-500">Cost of ONE prize. Fills in by itself.</p>
                 <Input
                   id="unit-cost"
                   type="number"
@@ -597,12 +561,8 @@ export default function ProductEntryWithExport() {
               </div>
             </div>
 
-            <div className="space-y-2">
-              <Label>Calculated Ticket Value</Label>
-              <div className="p-2 bg-gray-100 rounded-md font-medium">
-                {unitCost ? roundUpToInterval(calculateRawTicketAmount(Number(unitCost))) : 0}
-              </div>
-            </div>
+            <TicketPriceResult unitCost={Number(unitCost)} />
+            <TicketRulesCheatSheet />
 
             <Button type="submit" className="w-full md:w-auto">
               Add Product
@@ -911,7 +871,7 @@ export default function ProductEntryWithExport() {
                   ) : (
                     <div className="flex items-center gap-2">
                       <span className="font-medium">
-                        {roundUpToInterval(calculateRawTicketAmount(editingProduct.unitCost))}
+                        {ticketValueForCost(editingProduct.unitCost)}
                       </span>
                       <Button
                         variant="outline"
